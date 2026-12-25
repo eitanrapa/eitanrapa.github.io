@@ -54,7 +54,10 @@
         <li><a href="#turkiye-2023">2023 Kahramanmaraş doublet, Türkiye (Mw 7.8, 7.7)</a></li>
         <li><a href="#maduo-2021">2021 Maduo, China (Mw 7.3)</a></li>
         <li><a href="#ridgecrest-2019">2019 Ridgecrest sequence, California (Mw 6.4, 7.1)</a></li>
+        <li><a href="#palu-2018">2018 Palu, Indonesia (Mw 7.5)</a></li>
+        <li><a href="#sarpol-2017">2017 Sarpol-e Zahab, Iran&ndash;Iraq (Mw 7.3)</a></li>
         <li><a href="#kaikoura-2016">2016 Kaikōura, New Zealand (Mw 7.8)</a></li>
+        <li><a href="#gorkha-2015">2015 Gorkha, Nepal (Mw 7.8)</a></li>
       </ul>
 
       <article class="project" id="panama-2026">
@@ -581,6 +584,115 @@
         </details>
       </article>
 
+      <article class="project" id="palu-2018">
+        <h2>2018 Palu Earthquake, Indonesia</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>28 September 2018, 10:02 UTC; Mw 7.5 (USGS)</dd>
+          <dt>Our model</dt>
+          <dd>Mw 7.54; peak slip 5.9 m at 4 km depth, just south of the city of Palu; left-lateral, with 2.5&ndash;4.3 m of
+          normal slip at the surface at the releasing bend near 1.2°S. The slip north of Palu bay, about a third of the total,
+          is not confirmed (see the slip figure)</dd>
+          <dt>Fault</dt>
+          <dd>The Palu&ndash;Koro fault and its continuation north of the bay, 170 km long, to 20 km depth: vertical north of the
+          bay, dipping 67° east south of it, and turning from one to the other beneath it; the dips chosen by cross-validation.
+          On land the line follows the step in the along-track motion and the mapped rupture. Nothing we have sees the fault in
+          the bay, and the line there is the mapped one</dd>
+          <dt>Data</dt>
+          <dd>ALOS-2 (ARIA, JPL): line-of-sight motion on path 25 and along-track motion on paths 25 and 26, all descending,
+          sampled more than 2 km from the fault. The Nevada Geodetic Laboratory lists no GNSS station near
+          enough to help</dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/palu_2018_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.09 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/palu_2018/slip.webp"><img src="../../assets/img/slip/palu_2018/slip.webp" alt="Slip on the fault of the 2018 Palu earthquake, and a map of its trace" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude against distance along strike from the northern end and depth, with the moment magnitude and peak slip. (B) The fault's surface trace on a shaded-relief map, its bottom edge dashed where the fault dips, with the USGS epicentre. Two checks against measurements the model was not given. Between the city and 1.04°S it has 5.0&ndash;5.5 m of left-lateral slip at the surface, and the larger offsets measured on the ground there are 4.6&ndash;5.6 m (the 90th percentile in each 5 km); over the next 15 km, up to the bend, the ten measured reach at most 3.5 m, against about 5 m in the model. North of the bay (the first 70 km), only two radar measurements right beside the fault are usable where the model slips most: they show 1.0 and 1.5 m, and the model 3.6 and 4.3 m. The rest of that ground changed too much between the images.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/palu_2018/geometry.webp"><img src="../../assets/img/slip/palu_2018/geometry.webp" alt="Three-dimensional view of the fault of the 2018 Palu earthquake, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The fault in three dimensions, seen from the east-south-east, coloured by slip, with the mesh, the surface trace, the coastline and the hypocentre; depth exaggerated ×2.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: an interferogram and along-track motion</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/palu_2018/insar.webp"><img src="../../assets/img/slip/palu_2018/insar.webp" alt="ALOS-2 interferogram of the 2018 Palu earthquake, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Interferogram.</strong> Path 25, 27 September to 11 October 2018, (A) as processed (ARIA, JPL) and (B) corrected: the inversion's cubic ramp removed from the whole product. The inversion itself sampled it more than 2 km from the fault. ARIA left out the blank ground along the fault, where the images no longer match. Wrapped phase: one cycle of colour is half the radar wavelength of line-of-sight change (12.1 cm).</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/palu_2018/offsets_corrected.webp"><img src="../../assets/img/slip/palu_2018/offsets_corrected.webp" alt="ALOS-2 along-track motion in the 2018 Palu earthquake, as processed and with the inversion's planes removed" loading="lazy"></a>
+            <figcaption><strong>Along-track motion.</strong> Motion along the satellite's flight direction, positive to the south-south-west, from multiple-aperture interferometry (ARIA, JPL): (A, B) path 25, 27 September to 11 October, and (C, D) path 26, 20 August to 1 October. Each is drawn as processed, less its median, and corrected, less the plane the inversion fitted. Red west of the fault and blue east of it is left-lateral motion. Blank ground is where ARIA masked the images or where we left out pixels that scatter by more than 0.1 m from their neighbours. Path 25 is fitted in two pieces, north and south of 0.70°S, because the two pairs differ twice as much near the fault in the north (0.30 m) as in the south (0.15 m).</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/palu_2018/fits_range.webp"><img src="../../assets/img/slip/palu_2018/fits_range.webp" alt="Data, model and residual for the 2018 Palu earthquake: line of sight" loading="lazy"></a>
+            <figcaption><strong>Fits: line of sight.</strong> Path 25's samples: (A) the data with the inversion's ramp removed, (B) the model's fault part and (C) the residual, with its rms.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/palu_2018/fits_along.webp"><img src="../../assets/img/slip/palu_2018/fits_along.webp" alt="Data, model and residual for the 2018 Palu earthquake: along-track motion" loading="lazy"></a>
+            <figcaption><strong>Fits: along-track motion.</strong> Each path's samples: (A) the data with the inversion's planes removed, (B) the model's fault part and (C) the residual, with its rms. The largest misfits are around the bend.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/palu_2018/uncertainty.webp"><img src="../../assets/img/slip/palu_2018/uncertainty.webp" alt="Uncertainty of slip for the 2018 Palu earthquake" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each series' noise is taken as measured on its residual beyond 10 km of the fault (line of sight 28 mm, correlated over 10.5 km; along track 109&ndash;251 mm, correlated over 1.5&ndash;3.5 km) and propagated through the final inversion, linearised about its solution. It does not include the dips, the crust or the smoothing, nor the doubt about the slip north of the bay.</figcaption>
+          </figure>
+        </details>
+      </article>
+
+      <article class="project" id="sarpol-2017">
+        <h2>2017 Sarpol-e Zahab Earthquake, Iran&ndash;Iraq</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>12 November 2017, 18:18 UTC; Mw 7.3 (USGS)</dd>
+          <dt>Our model</dt>
+          <dd>Mw 7.34; peak slip 4.0 m at 14 km depth; reverse and right-lateral (rake 140°). Slip of more than 1 m covers one
+          zone 50 km long, between 10 and 18 km depth; it does not reach the surface</dd>
+          <dt>Fault</dt>
+          <dd>One plane striking 354° and dipping 16° east, 84 km long, from 5 to 25 km depth, found by fitting one uniform
+          rectangle and then by cross-validation. The dip is known to about 3° and the depth to about 1 km. The steep plane that
+          the seismic waves also allow fits twice as badly</dd>
+          <dt>Data</dt>
+          <dd>Sentinel-1 interferograms (COMET LiCSAR) on tracks 072 and 174 (ascending) and 079 (descending), ending 5, 6 and
+          18 days after the earthquake. Around the largest uplift their unwrapping had lost up to four fringes (11 cm), which we
+          put back. The Nevada Geodetic Laboratory lists no
+          GNSS station within 200 km</dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/sarpol_2017_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.13 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/sarpol_2017/slip.webp"><img src="../../assets/img/slip/sarpol_2017/slip.webp" alt="Slip on the fault of the 2017 Sarpol-e Zahab earthquake, and the same slip on a map" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude on the fault against distance along strike from its northern end, drawn down dip with the depth marked, with the moment magnitude and peak slip. (B) The same slip projected up to the surface on a shaded-relief map: the thick line is the fault's upper edge, at 5 km depth, the box its outline, the dashed lines its depth, and the star the USGS epicentre. Outside the main patch the model has 0.24 m of slip on average, which adds up to 31% of the total. The data's noise explains only about 0.07 m of it. Slip after the earthquake, the atmosphere and the crust are candidates for the rest, and we cannot yet tell them apart.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/sarpol_2017/geometry.webp"><img src="../../assets/img/slip/sarpol_2017/geometry.webp" alt="Three-dimensional view of the fault of the 2017 Sarpol-e Zahab earthquake, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The fault in three dimensions, seen from the south-west, coloured by slip, with the mesh, its upper edge (thick line), the hypocentre, and the Iran&ndash;Iraq border and lakes at the surface; depth exaggerated ×1.5.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: interferograms</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/sarpol_2017/insar.webp"><img src="../../assets/img/slip/sarpol_2017/insar.webp" alt="Sentinel-1 interferograms of the 2017 Sarpol-e Zahab earthquake, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Interferograms.</strong> Each track (A) as processed (COMET LiCSAR) and (B) corrected: the inversion's linear ramp removed from the whole product. The fringes we put back do not show, because the phase is drawn wrapped. The descending track ends near 34.6°N, across the southern part of the rupture, so that part rests on the ascending tracks alone. Wrapped phase: one cycle of colour is half the radar wavelength of line-of-sight change (2.8 cm).</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/sarpol_2017/fits_phase.webp"><img src="../../assets/img/slip/sarpol_2017/fits_phase.webp" alt="Data, model and residual for the 2017 Sarpol-e Zahab earthquake: interferograms" loading="lazy"></a>
+            <figcaption><strong>Fits: interferograms.</strong> Each track's samples, with the lost fringes put back: (A) the data with the inversion's ramp removed, (B) the model's fault part and (C) the residual, with its rms.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/sarpol_2017/uncertainty.webp"><img src="../../assets/img/slip/sarpol_2017/uncertainty.webp" alt="Uncertainty of slip for the 2017 Sarpol-e Zahab earthquake" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each track's noise is taken as measured on its residual beyond 10 km of the fault (7&ndash;18 mm, correlated over 8.5&ndash;29.5 km) and propagated through the final inversion, linearised about its solution. It does not include the choice of plane, the crust or the smoothing.</figcaption>
+          </figure>
+        </details>
+      </article>
+
       <article class="project" id="kaikoura-2016">
         <h2>2016 Kaikōura Earthquake, New Zealand</h2>
         <hr>
@@ -638,6 +750,60 @@
         </details>
       </article>
 
+      <article class="project" id="gorkha-2015">
+        <h2>2015 Gorkha Earthquake, Nepal</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>25 April 2015, 06:11 UTC; Mw 7.8 (USGS)</dd>
+          <dt>Our model</dt>
+          <dd>Mw 7.87; peak slip 6.5 m at 7.5 km below sea level, north-east of Kathmandu; thrust. Slip of more than 1 m lies
+          between 5 and 13 km below sea level and does not reach the surface</dd>
+          <dt>Fault</dt>
+          <dd>The Main Himalayan Thrust, 230 km along a strike of 281°, from 4 to 27 km below sea level, dipping 6° north down to
+          10 km and 15° below; the strike, dips and depth chosen by cross-validation. Every sample is modelled at its own
+          elevation, mostly between 0.3 and 5.2 km: assuming a flat surface would change the modelled motion by 10&ndash;24%</dd>
+          <dt>Data</dt>
+          <dd>ALOS-2 interferograms (Lindsey et al., 2015): two pairs on path 48 and one on path 47 (descending), and one on path
+          157 (ascending); a Sentinel-1 interferogram on track 019 (COMET LiCSAR), sampled mostly away from the rupture; and 15 GNSS
+          stations (Nevada Geodetic Laboratory), four of them on or beside it. The pairs end 3&ndash;8 days after the earthquake, so they
+          include some slip after it, and all end before the Mw 7.3 of 12 May</dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/gorkha_2015_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.18 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/gorkha_2015/slip.webp"><img src="../../assets/img/slip/gorkha_2015/slip.webp" alt="Slip on the Main Himalayan Thrust in the 2015 Gorkha earthquake, and the same slip on a map" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude on the fault against distance along strike from its western end, drawn down dip with the depth below sea level marked, with the moment magnitude and peak slip. (B) The same slip projected up to the surface on a shaded-relief map: the thick line is the fault's upper edge, at 4 km below sea level, the box its outline, the dashed lines its depth, and the star the USGS epicentre. The faint slip below 12 km, 14% of the total, may have come after the earthquake or from the simplified crust and fault shape. The model uses all the data we have, so there is nothing left over to test it on.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/gorkha_2015/geometry.webp"><img src="../../assets/img/slip/gorkha_2015/geometry.webp" alt="Three-dimensional view of the fault of the 2015 Gorkha earthquake, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The fault in three dimensions, seen from the south-south-west, coloured by slip, with the mesh, its upper edge (thick line), the hypocentre, and Nepal's borders at the surface; depth exaggerated ×2.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: interferograms and GNSS</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/gorkha_2015/insar.webp"><img src="../../assets/img/slip/gorkha_2015/insar.webp" alt="Interferograms of the 2015 Gorkha earthquake, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Interferograms.</strong> Each track (A) as processed (ALOS-2: Lindsey et al., 2015; Sentinel-1: COMET LiCSAR) and (B) corrected: the inversion's ramp removed from the whole product, cubic for ALOS-2 and linear for Sentinel-1. The ALOS-2 maps are the released points, about 1 km apart; the thin gaps between them are filled here for display only. The two path 48 pairs share their last image, so part of their noise is the same. Wrapped phase: one cycle of colour is half the radar wavelength of line-of-sight change (12.1 cm for ALOS-2, 2.8 cm for Sentinel-1).</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/gorkha_2015/gnss_offsets.webp"><img src="../../assets/img/slip/gorkha_2015/gnss_offsets.webp" alt="GNSS displacements for the 2015 Gorkha earthquake, the whole network and the near field" loading="lazy"></a>
+            <figcaption><strong>GNSS.</strong> (A) The network's horizontal displacements, observed (black) and fitted by our model (red); the stations in the dashed box are drawn in (B) at their own scale. Each is the median of the 5 days after the earthquake minus that of the 10 days before. The station north of Kathmandu moved 1.8 m south and 1.3 m up. The model fits the 15 stations, vertical included, to 12 mm rms.</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/gorkha_2015/fits_phase.webp"><img src="../../assets/img/slip/gorkha_2015/fits_phase.webp" alt="Data, model and residual for the 2015 Gorkha earthquake: interferograms" loading="lazy"></a>
+            <figcaption><strong>Fits: interferograms.</strong> Each track's samples: (A) the data with the inversion's ramp removed, (B) the model's fault part and (C) the residual, with its rms.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/gorkha_2015/uncertainty.webp"><img src="../../assets/img/slip/gorkha_2015/uncertainty.webp" alt="Uncertainty of slip for the 2015 Gorkha earthquake" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each track's noise is taken as measured on its residual beyond 10 km of the fault (9&ndash;26 mm, correlated over 5.5&ndash;18.5 km), and the GNSS noise as 2.3 times its assigned error, which is what the misfits show. Both are propagated through the final inversion, linearised about its solution. It does not include the fault's shape, the crust or the smoothing.</figcaption>
+          </figure>
+        </details>
+      </article>
+
       <div class="page-note">
         <p>These models are research products and will change as the data and methods improve. Last updated
         24 December 2026.</p>
@@ -646,7 +812,9 @@
         Copernicus Sentinel-2 (ESA), with offsets for Ridgecrest from Valkaniotis (2019, Zenodo); ALOS-2 and Sentinel-1
         interferograms for Ridgecrest and Kaikōura from Xu, Tong, Sandwell and colleagues (UC San Diego); the Kaikōura
         3-D displacement field from Xu et al. (2026, Zenodo); the Kumamoto 3-D displacement field (doi:10.57499/GSI_SAR_2026_001) and fault trace from the Geospatial Information Authority of Japan;
-        for Noto, ALOS-2 offsets from Xu et al. (2024, Zenodo), interferograms from Guo et al. (2025, Zenodo), the 3-D displacement field from Ma et al. (2024, Zenodo) and offshore fault segments from Enomoto and Kaneko (2025, Zenodo); fault traces for Kaikōura from Xu et al. (2018) and for
+        for Noto, ALOS-2 offsets from Xu et al. (2024, Zenodo), interferograms from Guo et al. (2025, Zenodo), the 3-D displacement field from Ma et al. (2024, Zenodo) and offshore fault segments from Enomoto and Kaneko (2025, Zenodo);
+        for Palu, ALOS-2 line-of-sight and along-track motion from the ARIA project (NASA/JPL-Caltech), and the mapped rupture and ground offsets from the Fault Displacement Hazard Initiative database (doi:10.25346/S6/Y4F9LJ);
+        for Gorkha, ALOS-2 interferograms from Lindsey et al. (2015, UC San Diego) and elevations from Copernicus WorldDEM-90 (© DLR e.V. 2010&ndash;2014 and © Airbus Defence and Space GmbH 2014&ndash;2018, provided under COPERNICUS by the European Union and ESA); fault traces for Kaikōura from Xu et al. (2018) and for
         Ridgecrest from Valkaniotis (2019) and Ponti et al. (2020, USGS); GNSS from the Nevada Geodetic Laboratory;
         earthquake parameters from the USGS. Maps: shaded relief from GMT's
         earth_relief (SRTM15+ and SRTM), coastlines and borders from GSHHG.</p>
