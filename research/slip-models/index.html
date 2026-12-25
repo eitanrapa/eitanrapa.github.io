@@ -54,6 +54,7 @@
         <li><a href="#cebu-2025">2025 Cebu, Philippines (Mw 6.9)</a> &ndash; provisional</li>
         <li><a href="#myanmar-2025">2025 Mandalay, Myanmar (Mw 7.7)</a></li>
         <li><a href="#tingri-2025">2025 Dingri, Tibet (Mw 7.1)</a></li>
+        <li><a href="#hualien-2024">2024 Hualien, Taiwan (Mw 7.4)</a></li>
         <li><a href="#wushi-2024">2024 Wushi, China (Mw 7.0)</a></li>
         <li><a href="#noto-2024">2024 Noto Peninsula, Japan (Mw 7.5)</a></li>
         <li><a href="#herat-2023">2023 Herat sequence, Afghanistan (Mw 6.3, four times)</a></li>
@@ -62,6 +63,7 @@
         <li><a href="#chishang-2022">2022 Chishang and Guanshan, Taiwan (Mw 6.9, 6.5)</a></li>
         <li><a href="#abra-2022">2022 Abra, Philippines (Mw 7.0)</a> &ndash; provisional</li>
         <li><a href="#menyuan-2022">2022 Menyuan, China (Mw 6.6)</a></li>
+        <li><a href="#nippes-2021">2021 Nippes, Haiti (Mw 7.2)</a></li>
         <li><a href="#maduo-2021">2021 Maduo, China (Mw 7.3)</a></li>
         <li><a href="#petrinja-2020">2020 Petrinja, Croatia (Mw 6.4)</a> &ndash; provisional</li>
         <li><a href="#elazig-2020">2020 Elazığ, Türkiye (Mw 6.7)</a></li>
@@ -456,6 +458,56 @@
           <figure class="slip-figure">
             <a href="../../assets/img/slip/tingri_2025/uncertainty.webp"><img src="../../assets/img/slip/tingri_2025/uncertainty.webp" alt="Uncertainty of slip for the 2025 Dingri, Tibet earthquake" loading="lazy"></a>
             <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each track's noise covariance is fitted to its residuals by restricted maximum likelihood and propagated through the final inversion, linearised about its solution. For ALOS-2's interferogram and azimuth offsets that fit was not stable, and their noise is taken as independent at their residual rms, which leaves out correlated noise: a lower bound there.</figcaption>
+          </figure>
+        </details>
+      </article>
+
+      <article class="project" id="hualien-2024">
+        <h2>2024 Hualien Earthquake, Taiwan</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>2 April 2024, 23:58 UTC; Mw 7.4 (USGS)</dd>
+          <dt>Our model</dt>
+          <dd>Mw 7.40, on two faults that cross under the coast. The gentle one slipped up to 2.0 m (Mw 7.27) and the steep one up to 1.5 m (Mw 7.12), both at 21 km depth. The slip is mostly reverse and does not reach the surface</dd>
+          <dt>Main caveat</dt>
+          <dd>Which fault slipped more is not settled. When we invert a synthetic earthquake on the steep fault alone, a third of the slip comes back on the gentle one. Published models disagree too: <a href="https://doi.org/10.1029/2024GL110255">Cheloni et al. (2024)</a> make the gentle fault the main one, and <a href="https://doi.org/10.1038/s41598-024-82971-x">Zheng et al. (2024)</a> use only a fault dipping south-east. The size depends on the smoothing: a rougher model, with Mw 7.62 and 4.6 m of peak slip, predicts left-out data equally well (within 1%) but does worse in the synthetic tests, so we do not use it</dd>
+          <dt>Faults</dt>
+          <dd>Two planes: the gentle one 90 km long, strike 213°, dipping 30° west-north-west from 8 to 38 km depth, and the steep one 80 km long, strike 25°, dipping 70° east-south-east from 8 to 55 km. They cross at 20 to 25 km depth. Together they predict left-out data about 12% better than either alone, each tried at its own best position</dd>
+          <dt>Data</dt>
+          <dd>Interferograms from Sentinel-1 track 105 (descending) and LuTan-1 (ascending), by Zheng et al. (2024, Zenodo), and from Sentinel-1 track 069 (ascending) and ALOS-2 paths 138 (ascending) and 025 (descending), as sampled by Cheloni et al. (2024, Zenodo), without the samples that lay over the sea; offsets at 103 GNSS stations from the Nevada Geodetic Laboratory. No data are left to test the model with</dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/hualien_2024_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.06 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/hualien_2024/slip.webp"><img src="../../assets/img/slip/hualien_2024/slip.webp" alt="Slip on the two faults of the 2024 Hualien earthquake, and a map of them" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude on each fault against distance along strike and depth, both at one scale, with the moment magnitude and peak slip. Distance starts at the gentle fault's south-western end but at the steep fault's north-eastern end, so the two panels face opposite ways. (B) The two faults on a shaded-relief map, in the colours of their labels in A (black: the gentle fault): the thick lines are their upper edges, at 8 km depth, the dashed lines their outlines, and the shaded contours their slip. The star is the USGS epicentre. Slip below about 30 km is not resolved: for a synthetic earthquake with none below 28 km, the inversion puts 19% of the slip below 30 km, and the model has 23% there.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/hualien_2024/geometry.webp"><img src="../../assets/img/slip/hualien_2024/geometry.webp" alt="Three-dimensional view of the two faults of the 2024 Hualien earthquake, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The two faults in three dimensions, seen from the west-south-west, so that north is on the left, coloured by slip, with the meshes, their upper edges (black: the gentle fault; red: the steep one), the coastline and the USGS hypocentre, which lies 2.5 km from the steep fault and 18 km from the gentle one; depth not exaggerated.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: interferograms and GNSS</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/hualien_2024/insar.webp"><img src="../../assets/img/slip/hualien_2024/insar.webp" alt="Interferograms of the 2024 Hualien earthquake, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Interferograms.</strong> Each track (A) as processed and (B) corrected: the inversion's ramp, linear for Sentinel-1 and cubic for LuTan-1 and ALOS-2, removed from the whole product. T069A, P138A and P025D are drawn from the samples of Cheloni et al. (2024), joined smoothly. The released files do not give the image dates. Removing the ramp adds stripes to T069A because that map, as released, is tilted by about 40 mm every 10 km; the GNSS stations under it show the same tilt, within its error. The black outlines are where each fault slipped more than 0.5 m. Wrapped phase: one cycle of colour is half the radar wavelength of line-of-sight change (2.8 cm for Sentinel-1, 11.9 cm for LuTan-1, 12.1 cm for ALOS-2).</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/hualien_2024/gnss_offsets.webp"><img src="../../assets/img/slip/hualien_2024/gnss_offsets.webp" alt="GNSS offsets of the 2024 Hualien earthquake, observed and fitted by the model" loading="lazy"></a>
+            <figcaption><strong>GNSS.</strong> Horizontal offsets, observed (black) and fitted by our model (red): (A) all of the island except the stations inside the dashed box, which are in (B), at half the scale. The misfit is 8 mm over the three components, for offsets of 51 mm (rms). The largest miss is on the coast beside the rupture, where one station moved 8 cm farther east than the model has it.</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/hualien_2024/fits_phase.webp"><img src="../../assets/img/slip/hualien_2024/fits_phase.webp" alt="Data, model and residual for the 2024 Hualien earthquake: interferograms" loading="lazy"></a>
+            <figcaption><strong>Fits.</strong> Each track's samples: (A) the data with the inversion's ramp removed, (B) the model's fault part and (C) the residual, with its rms. T069A and P025D fit worst. P025D's misfit lies in east&ndash;west bands across the whole map, up to 60 km from the rupture; we have not explained them.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/hualien_2024/uncertainty.webp"><img src="../../assets/img/slip/hualien_2024/uncertainty.webp" alt="Uncertainty of slip for the 2024 Hualien earthquake" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each map's noise is taken as measured on its residual beyond 10 km of the faults (9&ndash;49 mm, correlated over 2.5&ndash;20.5 km) and the GNSS noise as 1.1 times its assigned error, which is what the misfit shows. Both are propagated through the final inversion, linearised about its solution. It does not include the faults' position and dip, the crust, the smoothing, or the choice of which fault slipped.</figcaption>
           </figure>
         </details>
       </article>
@@ -875,6 +927,56 @@
           <figure class="slip-figure">
             <a href="../../assets/img/slip/menyuan_2022/uncertainty.webp"><img src="../../assets/img/slip/menyuan_2022/uncertainty.webp" alt="Uncertainty of slip for the 2022 Menyuan earthquake" loading="lazy"></a>
             <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each track's noise is taken as measured on its residual beyond 10 km of the faults (1.9&ndash;3.4 mm, correlated over 15.5&ndash;17.5 km) and propagated through the final inversion, linearised about its solution. It does not include the dips, the crust or the smoothing. Near the rupture the misfit is larger than this noise, so the real uncertainty is larger too.</figcaption>
+          </figure>
+        </details>
+      </article>
+
+      <article class="project" id="nippes-2021">
+        <h2>2021 Nippes Earthquake, Haiti</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>14 August 2021, 12:29 UTC; Mw 7.2 (USGS)</dd>
+          <dt>Our model</dt>
+          <dd>Mw 7.24, on two faults. The eastern one, which does not reach the surface, slipped up to 3.1 m at 12 km depth, left-lateral and reverse (Mw 7.11). To its west the Ravine du Sud fault slipped up to 2.6 m, left-lateral with some reverse slip, from the surface to about 17 km depth (Mw 6.94)</dd>
+          <dt>Main caveat</dt>
+          <dd>Near the faults the radar maps disagree with each other by more than their noise, so the details of the slip there are uncertain. The 2.5 m of slip at the surface on the Ravine du Sud fault hardly depends on any one map (2.3 to 2.6 m when each is left out in turn), but we found no measurements on the ground to compare it with. No other data are left to test the model with</dd>
+          <dt>Faults</dt>
+          <dd>Two planes dipping north: the eastern one 50 km long, strike 268.5°, dip 63°, from 1 to 30 km depth, and the Ravine du Sud fault 37 km long, strike 261°, dip 75°, from the surface to 24 km. Our fit put the second within 0.5 km of the mapped fault. Without it the error on left-out data doubles</dd>
+          <dt>Data</dt>
+          <dd>Interferograms from Sentinel-1 track 004 (ascending) and ALOS-2 paths 042 and 043 (ascending) and 138 (descending), by Yin et al. (2025, Zenodo), and from Sentinel-1 track 142 (descending), by Raimbault et al. (2023, Zenodo), without the samples that lay over the sea; GNSS offsets at 28 stations from Raimbault et al. (2023)</dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/nippes_2021_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.05 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/nippes_2021/slip.webp"><img src="../../assets/img/slip/nippes_2021/slip.webp" alt="Slip on the two faults of the 2021 Nippes earthquake, and a map of them" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude on each fault against distance along strike from its western end and depth, both at one scale, with the moment magnitude and peak slip. (B) The two faults on a shaded-relief map, in the colours of their labels in A (black: the eastern fault): the thick lines are their upper edges, the dashed lines their outlines, and the shaded contours their slip. The star is the USGS epicentre. The data do ask for slip near the surface on the Ravine du Sud fault: for a synthetic earthquake with none above 4 km, the inversion returns at most 0.2 m in the top 2 km. Slip below 18 km is not resolved: for a synthetic earthquake with none below 16 km, the inversion puts 10% of the slip there, and the model has 11%.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/nippes_2021/geometry.webp"><img src="../../assets/img/slip/nippes_2021/geometry.webp" alt="Three-dimensional view of the two faults of the 2021 Nippes earthquake, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The two faults in three dimensions, seen from the south-south-west, coloured by slip, with the meshes, their upper edges (black: the eastern fault; red: the Ravine du Sud fault), the coastline and the USGS hypocentre, 2 km from the eastern fault; depth not exaggerated.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: interferograms and GNSS</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/nippes_2021/insar.webp"><img src="../../assets/img/slip/nippes_2021/insar.webp" alt="Interferograms of the 2021 Nippes earthquake, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Interferograms.</strong> Each track (A) as processed and (B) corrected: the inversion's ramp, linear for Sentinel-1 and cubic for ALOS-2, removed, with a constant of its own for each separate piece of a map. The pairs are 5 to 17 August 2021 (T004A), 3 to 15 August (T142D), 23 December 2020 to 18 August 2021 (P043A), 1 January to 27 August 2021 (P042A) and 10 December 2019 to 17 August 2021 (P138D). T004A is blank within 3 km of the jumps in its unwrapping, because it puts the western step 2 to 2.5 km north of where both ALOS-2 maps and the mapped fault have it. T142D is drawn from sparse samples, joined smoothly. Pieces with fewer than two samples in the inversion are blank in (B). Wrapped phase: one cycle of colour is half the radar wavelength of line-of-sight change (2.8 cm for Sentinel-1, 12.1 cm for ALOS-2).</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/nippes_2021/gnss_offsets.webp"><img src="../../assets/img/slip/nippes_2021/gnss_offsets.webp" alt="GNSS offsets of the 2021 Nippes earthquake, observed and fitted by the model" loading="lazy"></a>
+            <figcaption><strong>GNSS.</strong> Horizontal offsets, observed (black) and fitted by our model (red). The misfit is 33 mm over the three components, for offsets of 155 mm (rms). The largest horizontal misses, 13 and 10 cm, are at the station above the eastern fault and at one about 8 km south of it.</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/nippes_2021/fits_phase.webp"><img src="../../assets/img/slip/nippes_2021/fits_phase.webp" alt="Data, model and residual for the 2021 Nippes earthquake: interferograms" loading="lazy"></a>
+            <figcaption><strong>Fits.</strong> Each track's samples: (A) the data with the inversion's ramp removed, (B) the model's fault part and (C) the residual, with its rms. The largest misfits lie close to the faults: 33 to 69 mm (rms) within 5 km of them, against 14 to 31 mm beyond 10 km.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/nippes_2021/uncertainty.webp"><img src="../../assets/img/slip/nippes_2021/uncertainty.webp" alt="Uncertainty of slip for the 2021 Nippes earthquake" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each map's noise is taken as measured on its residual beyond 10 km of the faults (8&ndash;33 mm, correlated over 2.5&ndash;14.5 km) and the GNSS noise as 2.6 times its assigned error, which is what the misfit shows. Both are propagated through the final inversion, linearised about its solution. It does not include the faults' positions and dips, the crust, the smoothing, or the maps' disagreement near the faults.</figcaption>
           </figure>
         </details>
       </article>
@@ -1667,11 +1769,13 @@
         for Illapel, the Slab2 plate interface from Hayes et al. (2018, USGS);
         for Guerrero, the DISP-S1 displacement series from OPERA (NASA/JPL) and the Slab2 interface;
         for Cebu and Kumamoto (2016), our own processing of Copernicus Sentinel-1 data; offsets measured on the ground at Cebu from Llamas et al. (2026), and at Kumamoto from the Fault Displacement Hazard Initiative database;
+        for Hualien, interferograms from Zheng et al. (2024, Zenodo; Sentinel-1 and LuTan-1) and Cheloni et al. (2024, Zenodo; Sentinel-1 and ALOS-2);
         for Wushi, Sentinel-1 samples from Cheloni et al. (2024, Zenodo);
         for Herat, Sentinel-1 interferograms from He (2023, Zenodo) and Zhao (2025, Zenodo);
         for Al Haouz, ALOS-2 and Sentinel-1 samples from Cheloni et al. (2023, Zenodo);
         for Chishang and Guanshan, ALOS-2 interferograms, Sentinel-2 offsets and GNSS offsets from Tang et al. (2023, Zenodo);
         for Abra, a Sentinel-1 interferogram from Tang et al. (2023, Zenodo);
+        for Haiti, Sentinel-1 and ALOS-2 samples from Yin et al. (2025, Zenodo), and a Sentinel-1 map and GNSS offsets from Raimbault et al. (2023, Zenodo);
         for Petrinja, survey benchmarks and GNSS from Henriquet et al. (2022, Zenodo) and ground offsets from Baize et al. (2021, Zenodo);
         for Pedernales, a Sentinel-1 interferogram from Kwong et al. (2019) and the Slab2 interface;
         for Sarez, a Sentinel-1 interferogram from ARIA (NASA/JPL and ASF), the fault line of Elliott et al. (2020) and GNSS offsets from Zubovich et al. (2022, Zenodo);
