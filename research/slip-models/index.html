@@ -42,6 +42,10 @@
         exactly. NISAR data are processed from the single-look complex images with our own split-spectrum
         ionospheric correction (<a href="https://github.com/eitanrapa/nisar_tools">nisar_tools</a>). Each model can be
         downloaded: the nodes and triangles of its mesh with their slip, as CSV.</p>
+        <p>Each model&rsquo;s Mw adds up the slip on every part of the fault, whatever its direction. The <em>net</em> Mw beside it
+        adds the slip as vectors (the size of the summed moment tensor), so slip in opposing directions cancels. Part of
+        that is real, where faults or directions of slip differ, and part is fitted noise. The net is the one to compare with
+        the USGS&rsquo;s Mw.</p>
         <p>Models marked <em>provisional</em> have an unresolved problem, stated under &ldquo;Main caveat&rdquo;. They are here to be
         examined and should not be relied on yet.</p>
       </div>
@@ -87,7 +91,7 @@
           <dt>Date</dt>
           <dd>9 October 2026; Mw 7.7 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.82; peak slip 10.8 m, on the main Azuero&ndash;Soná sheet at about 6 km depth</dd>
+          <dd>Mw 7.82 (net 7.74); peak slip 10.8 m, on the main Azuero&ndash;Soná sheet at about 6 km depth</dd>
           <dt>Faults</dt>
           <dd>Three sheets of the Azuero&ndash;Soná fault system (the main Azuero&ndash;Soná sheet, the Azuero fault and
           GEM fault 194), dipping 40&ndash;80° north, to 20 km depth; the Azuero&ndash;Soná sheet ends on the
@@ -138,7 +142,7 @@
           <dt>Date</dt>
           <dd>28 July 2026, 07:27 UTC; Mw 6.8 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 6.84, peak slip 2.8 m at 5 km depth; right-lateral, with normal slip along the south-western two-thirds (rake &minus;168°). It covers the earthquake and about three weeks after it, since the interferograms end 16&ndash;24 days later. Its moment is 1.34 times USGS's. GNSS grew by only 1&ndash;14% between days 1&ndash;5 and days 16&ndash;24, which does not account for that, though afterslip in the first days cannot be separated from the earthquake</dd>
+          <dd>Mw 6.84 (net 6.81), peak slip 2.8 m at 5 km depth; right-lateral, with normal slip along the south-western two-thirds (rake &minus;168°). It covers the earthquake and about three weeks after it, since the interferograms end 16&ndash;24 days later. Its moment is 1.34 times USGS's. GNSS grew by only 1&ndash;14% between days 1&ndash;5 and days 16&ndash;24, which does not account for that, though afterslip in the first days cannot be separated from the earthquake</dd>
           <dt>Fault</dt>
           <dd>The Hinagu fault zone on the mapped surface displacement boundary of the Geospatial Information Authority of Japan (GSI), dipping north-west: 70° at the surface shallowing to 50° at 20 km along its south-western half, and steeper to the north-east. The dips were chosen by cross-validation, which halves the held-out misfit against a vertical fault and prefers about 65° to USGS's 75°. Cross-validation asks for no extension past the mapped ends, under the Yatsushiro Sea, though about 1 m of slip at depth reaches the south-western end, so the rupture may not stop exactly there. The bottom at 20 km is a modelling choice because cross-validation is flat from 14 to 40 km: Mw 6.82&ndash;6.92 for bottoms at 14&ndash;28 km, 6.98 at 40 km</dd>
           <dt>Data</dt>
@@ -167,7 +171,7 @@
           </figure>
           <figure class="slip-figure">
             <a href="../../assets/img/slip/kumamoto_2026/gnss_offsets.webp"><img src="../../assets/img/slip/kumamoto_2026/gnss_offsets.webp" alt="GNSS displacements for the 2026 Kumamoto earthquake, the whole network and the near field" loading="lazy"></a>
-            <figcaption><strong>GNSS.</strong> (A) The network, observed (black) and fitted by our model (red); the stations in the dashed box are drawn in (B) at their own scale, the longest arrow shortened and labelled with its length. Each offset is days 16&ndash;24 after the event minus the 10 days before. With the GNSS left out of the inversion, the rest predict them at a scale of 0.98 within 15 km of the fault, rising to 1.9 beyond 100 km on about 5 mm of signal; synthetic tests read 1.4&ndash;2.1 there, so that rise is not by itself a measurement. Station J468, south of the fault's end and near aftershocks of M5.3&ndash;5.6, moves 42 mm further south than the model.</figcaption>
+            <figcaption><strong>GNSS.</strong> (A) The network, observed (black) and fitted by our model (red); the stations in the dashed box are drawn in (B) at their own scale, the longest arrow shortened and labelled with its length. Each offset is days 16&ndash;24 after the event minus the 10 days before. With the GNSS left out of the inversion and plate motion removed, the rest predict the horizontal motion to about 3% within 15 km of the fault, but stations beyond 30 km moved 21&ndash;49% more than predicted. More than half of that excess built up after the first day, so it is mostly motion after the earthquake. Station J468, south of the fault's end and near aftershocks of M5.3&ndash;5.6, moves 42 mm further south than the model.</figcaption>
           </figure>
         </details>
         <details class="slip-more">
@@ -191,7 +195,7 @@
           <dd>24 June 2026; one rupture in two stages, which USGS lists as Mww 7.2 and Mww 7.5, 33 seconds apart
           (Mw 7.6 combined)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.60 for the whole rupture (every image spans both stages), with the harmonic mean of the two sides' rigidities above 25 km (7.66 with the south block's alone); peak slip 3.4 m</dd>
+          <dd>Mw 7.60 (net 7.59) for the whole rupture (every image spans both stages), with the harmonic mean of the two sides' rigidities above 25 km (7.66 with the south block's alone); peak slip 3.4 m</dd>
           <dt>Fault</dt>
           <dd>The San Sebastián fault, right-lateral strike-slip, about 260 km long, vertical, to 35 km depth, with a
           softer north block above 25 km (rigidity ratio 1.6)</dd>
@@ -240,7 +244,7 @@
           <dt>Date</dt>
           <dd>2 January 2026, 13:58 UTC; Mw 6.5 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 6.59; peak slip 0.14 m at 18 km depth near 16.8°N, 99.5°W, 9 km west of the epicentre; thrust, with some left-lateral slip</dd>
+          <dd>Mw 6.59 (net 6.51); peak slip 0.14 m at 18 km depth near 16.8°N, 99.5°W, 9 km west of the epicentre; thrust, with some left-lateral slip</dd>
           <dt>Main caveat</dt>
           <dd>Provisional. The signal is only a few centimetres. The data fix where the slip is and how deep, but not its shape, and its size depends on the method: Mw 6.2 to 6.6. The peak slip is a lower limit. <a href="https://doi.org/10.22201/igeof.2954436xe.2027.66.1.1987">Iglesias et al. (2027)</a>, from strong-motion records, put the main slip about 10 km farther west, and we cannot explain the difference</dd>
           <dt>Fault</dt>
@@ -286,7 +290,7 @@
           <dt>Date</dt>
           <dd>30 September 2025, 13:59 UTC; Mw 6.9 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 6.97; peak slip 2.3 m, at the surface just off the coast near 11.1°N, 124.1°E; right-lateral, with four-fifths of the slip between 1 and 16 km depth</dd>
+          <dd>Mw 6.97 (net 6.95); peak slip 2.3 m, at the surface just off the coast near 11.1°N, 124.1°E; right-lateral, with four-fifths of the slip between 1 and 16 km depth</dd>
           <dt>Main caveat</dt>
           <dd>Provisional. The slip at the surface is too high: on land the model has up to 2.1 m, where a field survey measured at most 1.5 m (<a href="https://doi.org/10.3389/feart.2026.1920046">Llamas et al., 2026</a>). We use no data within 2 km of the fault, so the smoothing carries deeper slip up to the surface</dd>
           <dt>Fault</dt>
@@ -344,7 +348,7 @@
           <dt>Date</dt>
           <dd>28 March 2025, 06:20 UTC; Mw 7.7</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.88, with the harmonic mean of the two sides' rigidities above 10 km (7.90 with the east block's alone); peak slip 5.7 m, near
+          <dd>Mw 7.88 (net 7.87), with the harmonic mean of the two sides' rigidities above 10 km (7.90 with the east block's alone); peak slip 5.7 m, near
           Mandalay and the epicentre</dd>
           <dt>Fault</dt>
           <dd>The Sagaing fault over 504 km, vertical in the south and dipping east to 60° in the north, to 30 km depth;
@@ -407,7 +411,7 @@
           <dt>Date</dt>
           <dd>7 January 2025, 01:05 UTC; Mw 7.1 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.06: 7.05 on the Dengmocuo fault and 5.88 on the western graben fault; peak slip 3.0 m, at the surface on
+          <dd>Mw 7.06 (net 7.03): 7.05 on the Dengmocuo fault and 5.88 on the western graben fault; peak slip 3.0 m, at the surface on
           the Dengmocuo fault near 28.75°N</dd>
           <dt>Faults</dt>
           <dd>The west-dipping Dengmocuo fault, normal with a left-lateral part, on the trace its near-field step follows (the
@@ -469,7 +473,7 @@
           <dt>Date</dt>
           <dd>2 April 2024, 23:58 UTC; Mw 7.4 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.40, on two faults that cross under the coast. The gentle one slipped up to 2.0 m (Mw 7.27) and the steep one up to 1.5 m (Mw 7.12), both at 21 km depth. The slip is mostly reverse and does not reach the surface</dd>
+          <dd>Mw 7.40 (net 7.35), on two faults that cross under the coast. The gentle one slipped up to 2.0 m (Mw 7.27) and the steep one up to 1.5 m (Mw 7.12), both at 21 km depth. The slip is mostly reverse and does not reach the surface</dd>
           <dt>Main caveat</dt>
           <dd>Which fault slipped more is not settled. When we invert a synthetic earthquake on the steep fault alone, a third of the slip comes back on the gentle one. Published models disagree too: <a href="https://doi.org/10.1029/2024GL110255">Cheloni et al. (2024)</a> make the gentle fault the main one, and <a href="https://doi.org/10.1038/s41598-024-82971-x">Zheng et al. (2024)</a> use only a fault dipping south-east. The size depends on the smoothing: a rougher model, with Mw 7.62 and 4.6 m of peak slip, predicts left-out data equally well (within 1%) but does worse in the synthetic tests, so we do not use it</dd>
           <dt>Faults</dt>
@@ -519,9 +523,9 @@
           <dt>Date</dt>
           <dd>22 January 2024, 18:09 UTC; Mw 7.0 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.13; peak slip 4.2 m at 10 km below sea level; reverse and left-lateral, with four-fifths of the slip between 6 and 19 km. It does not reach the surface</dd>
+          <dd>Mw 7.13 (net 7.05); peak slip 4.2 m at 10 km below sea level; reverse and left-lateral, with four-fifths of the slip between 6 and 19 km. It does not reach the surface</dd>
           <dt>Main caveat</dt>
-          <dd>The size may be a little high: about 14% of the slip lies where it is under a tenth of the peak, and the slip vectors summed give Mw 7.05. An earlier version, made without track 136, explained 84% of that track's signal but missed the eastern end of the rupture, which only that track sees. The model shown uses all three tracks, so nothing is left to test it with</dd>
+          <dd>The size may be a little high: about 14% of the slip lies where it is under a tenth of the peak, and the net Mw is 7.05. An earlier version, made without track 136, explained 84% of that track's signal but missed the eastern end of the rupture, which only that track sees. The model shown uses all three tracks, so nothing is left to test it with</dd>
           <dt>Fault</dt>
           <dd>One plane, 90 km long along strike 229°, dipping 60° north-west, from 1 to 26 km below sea level; its dip and depth chosen by cross-validation</dd>
           <dt>Data</dt>
@@ -565,7 +569,7 @@
           <dt>Date</dt>
           <dd>1 January 2024, 07:10 UTC; Mw 7.5 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.59, peak slip 7.7 m at the surface off the peninsula's north-western corner, with 5.7 m near 137.1° E and 4&ndash;5 m offshore to the north-east; reverse with a right-lateral part (rake 117°, against 102.5° in USGS's W-phase solution). Its moment is 1.35 times USGS's, partly from the layered crust's rigidity (mean 35 GPa; Mw 7.55 at a uniform 30 GPa). The swarm before the earthquake does not appear to explain the excess: two of the three pairs span months of it, and leaving both out raises Mw, to 7.62. Of the potency, 74% is above 10 km. All the data lie on the peninsula, on the hanging-wall side, but planted tests show they need the shallow and offshore slip: with no slip above 5 km in the truth, the inversion recovers 37% of the potency the real data give there, and with none north-east of the peninsula's tip, 12%. The split between 0&ndash;5 and 5&ndash;10 km is good to about 20%</dd>
+          <dd>Mw 7.59 (net 7.54), peak slip 7.7 m at the surface off the peninsula's north-western corner, with 5.7 m near 137.1° E and 4&ndash;5 m offshore to the north-east; reverse with a right-lateral part (rake 117°, against 102.5° in USGS's W-phase solution). Its moment is 1.35 times USGS's, partly from the layered crust's rigidity (mean 35 GPa; Mw 7.55 at a uniform 30 GPa). The swarm before the earthquake does not appear to explain the excess: two of the three pairs span months of it, and leaving both out raises Mw, to 7.62. Of the potency, 74% is above 10 km. All the data lie on the peninsula, on the hanging-wall side, but planted tests show they need the shallow and offshore slip: with no slip above 5 km in the truth, the inversion recovers 37% of the potency the real data give there, and with none north-east of the peninsula's tip, 12%. The split between 0&ndash;5 and 5&ndash;10 km is good to about 20%</dd>
           <dt>Fault</dt>
           <dd>A single fault along the north coast, on Enomoto and Kaneko's (2025) offshore segments stitched into a 136 km line and continued 5 km past each end, dipping south-east at 50° at the surface and shallowing to 30° at 20 km. We found no public file of the offshore trace. Cross-validation prefers this line to the straighter one of Guo et al. (2025), with a held-out misfit of 1.76 against 2.41, and asks for no extension past either end. One dip along strike does as well as any per-segment mix; a plain 45° is within 2%, and the two north-eastern segments, offshore of the data, do not constrain the dip. The bottom is at 20 km: cross-validation has a minimum at 18&ndash;20 km, and synthetic tests with true bottoms at 18 and 24 km both read 20, so it could lie from about 16 to 24 km (Mw 7.59&ndash;7.61); at 30 km Mw is 7.67. The separate western and eastern faults of Guo et al. (2025) have not been tested</dd>
           <dt>Data</dt>
@@ -625,9 +629,9 @@
           <dt>Date</dt>
           <dd>7 October 2023, 06:41 and 07:12 UTC, 11 October, 00:41, and 15 October, 03:36; Mw 6.3 each (USGS)</dd>
           <dt>Our model</dt>
-          <dd>7 October, both earthquakes together: Mw 6.57, peak slip 1.9 m at 5.7 km depth. 11 October: Mw 6.43, 2.3 m at 4.3 km. 15 October: Mw 6.40, 2.1 m at 3.7 km. Reverse faulting, mostly 2 to 9 km deep; none of it reaches the surface</dd>
+          <dd>7 October, both earthquakes together: Mw 6.57 (net 6.47), peak slip 1.9 m at 5.7 km depth. 11 October: Mw 6.43 (net 6.33), 2.3 m at 4.3 km. 15 October: Mw 6.40 (net 6.24), 2.1 m at 3.7 km. Reverse faulting, mostly 2 to 9 km deep; none of it reaches the surface</dd>
           <dt>Main caveat</dt>
-          <dd>The two earthquakes of 7 October cannot be separated, because no satellite passed in the half hour between them. Every radar map we found is in the model, so nothing is left to test it with. About a fifth of the slip lies where it is under a tenth of the peak; the slip vectors summed give Mw 6.47, 6.33 and 6.24</dd>
+          <dd>The two earthquakes of 7 October cannot be separated, because no satellite passed in the half hour between them. Every radar map we found is in the model, so nothing is left to test it with. About a fifth of the slip lies where it is under a tenth of the peak, which is why the net sizes are 0.10 to 0.16 lower</dd>
           <dt>Faults</dt>
           <dd>Three planes dipping north, one per date, each starting 0.5 km deep: 40 km long, strike 282°, dip 39.5°, to 14 km depth (7 October); 26 km, 264°, 36°, to 12 km (11 October); 26 km, 244°, 37°, to 12 km (15 October). Left-out data support the dips</dd>
           <dt>Data</dt>
@@ -671,7 +675,7 @@
           <dt>Date</dt>
           <dd>8 September 2023, 22:11 UTC; Mw 6.8 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 6.95; peak slip 1.3 m at 28 km depth; reverse, with some left-lateral slip, mostly between 15 and 36 km. It does not reach the surface</dd>
+          <dd>Mw 6.95 (net 6.92); peak slip 1.3 m at 28 km depth; reverse, with some left-lateral slip, mostly between 15 and 36 km. It does not reach the surface</dd>
           <dt>Main caveat</dt>
           <dd>Two different faults are possible. Left-out data prefer our steep one, but <a href="https://doi.org/10.1029/2023GL106992">Cheloni et al. (2024)</a> prefer one that dips gently to the south, for the position of the hypocentre and the strength of the crust. The USGS hypocentre lies about 12 km from our fault, and we cannot explain that. On a gentle fault the same data give Mw 7.14, with 2.4 m of slip at 25 km depth</dd>
           <dt>Fault</dt>
@@ -717,7 +721,7 @@
           <dt>Date</dt>
           <dd>6 February 2023; Mw 7.8 (01:17 UTC) and Mw 7.7 (10:24 UTC)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.84 and 7.68; peak slip 8.5 m (Pazarcık segment) and 8.5 m (Çardak fault)</dd>
+          <dd>Mw 7.84 (net 7.78) and 7.68 (net 7.63); peak slip 8.5 m (Pazarcık segment) and 8.5 m (Çardak fault)</dd>
           <dt>Faults</dt>
           <dd>The East Anatolian Fault (Amanos, Pazarcık and Erkenek segments, vertical), the Narlı fault, the Çardak
           fault (dipping 65° north) and a north&ndash;south strand, to 26 km depth; the dips and depth chosen by
@@ -785,7 +789,7 @@
           <dt>Date</dt>
           <dd>17 September 2022, Mw 6.5 (Guanshan), and 18 September, 06:44 UTC, Mw 6.9 (Chishang) (USGS)</dd>
           <dt>Our model</dt>
-          <dd>18 September: Mw 7.06, peak slip 2.6 m at 6 km depth, left-lateral and reverse. 17 September: Mw 6.57, peak slip 0.8 m at 11 km depth, mostly left-lateral</dd>
+          <dd>18 September: Mw 7.06 (net 7.04), peak slip 2.6 m at 6 km depth, left-lateral and reverse. 17 September: Mw 6.57 (net 6.52), peak slip 0.8 m at 11 km depth, mostly left-lateral</dd>
           <dt>Main caveat</dt>
           <dd>Our size for 18 September is above the USGS's. The radar pair that holds it ends 4 days later, so some of the slip may be later motion. The depth at which the slip ends is not resolved. The model does match satellite-image offsets that it never used (see the slip figure)</dd>
           <dt>Fault</dt>
@@ -835,7 +839,7 @@
           <dt>Date</dt>
           <dd>27 July 2022, 00:43 UTC; Mw 7.0 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.13, better read as Mw 6.9 to 7.1; peak slip 0.9 m at 20 km depth, with four-fifths of the slip between 11 and 30 km. It does not reach the surface</dd>
+          <dd>Mw 7.13 (net 7.01), better read as Mw 6.9 to 7.1; peak slip 0.9 m at 20 km depth, with four-fifths of the slip between 11 and 30 km. It does not reach the surface</dd>
           <dt>Main caveat</dt>
           <dd>Provisional. We found only one radar track. One line of sight cannot separate left-lateral from reverse slip, so the direction of slip in this model is not measured; the amount and the place are better known. No other data are available to test it</dd>
           <dt>Fault</dt>
@@ -881,7 +885,7 @@
           <dt>Date</dt>
           <dd>7 January 2022, 17:45 UTC; Mw 6.6 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 6.67: 6.65 on the Lenglongling fault and 5.93 on the eastern end of the Tuolaishan fault; peak slip 2.9 m, at the
+          <dd>Mw 6.67 (net 6.61): 6.65 on the Lenglongling fault and 5.93 on the eastern end of the Tuolaishan fault; peak slip 2.9 m, at the
           surface on the Lenglongling fault near 101.3°E; left-lateral</dd>
           <dt>Faults</dt>
           <dd>The Lenglongling fault, 31 km long, dipping 79° south-south-west, to 20 km depth, and the eastern end of the
@@ -938,7 +942,7 @@
           <dt>Date</dt>
           <dd>14 August 2021, 12:29 UTC; Mw 7.2 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.24, on two faults. The eastern one, which does not reach the surface, slipped up to 3.1 m at 12 km depth, left-lateral and reverse (Mw 7.11). To its west the Ravine du Sud fault slipped up to 2.6 m, left-lateral with some reverse slip, from the surface to about 17 km depth (Mw 6.94)</dd>
+          <dd>Mw 7.24 (net 7.21), on two faults. The eastern one, which does not reach the surface, slipped up to 3.1 m at 12 km depth, left-lateral and reverse (Mw 7.11). To its west the Ravine du Sud fault slipped up to 2.6 m, left-lateral with some reverse slip, from the surface to about 17 km depth (Mw 6.94)</dd>
           <dt>Main caveat</dt>
           <dd>Near the faults the radar maps disagree with each other by more than their noise, so the details of the slip there are uncertain. The 2.5 m of slip at the surface on the Ravine du Sud fault hardly depends on any one map (2.3 to 2.6 m when each is left out in turn), but we found no measurements on the ground to compare it with. No other data are left to test the model with</dd>
           <dt>Faults</dt>
@@ -988,7 +992,7 @@
           <dt>Date</dt>
           <dd>21 May 2021, 18:04 UTC; Mw 7.3 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.45: 7.43 on the Kunlun Pass&ndash;Jiangcuo fault and 6.71 on its eastern branch; peak slip 4.7 m, at the surface on
+          <dd>Mw 7.45 (net 7.41): 7.43 on the Kunlun Pass&ndash;Jiangcuo fault and 6.71 on its eastern branch; peak slip 4.7 m, at the surface on
           the main fault near 99.0°E. In a local crust (CSRM-1.0) the slip moves 0.13 m rms and Mw is 7.43</dd>
           <dt>Faults</dt>
           <dd>The Kunlun Pass&ndash;Jiangcuo fault on Hu's (2025) mapped trace, left-lateral, vertical at its western end and dipping
@@ -1045,7 +1049,7 @@
           <dt>Date</dt>
           <dd>29 December 2020, 11:19 UTC; Mw 6.4 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 6.46; peak slip 2.2 m at 0.8 km depth near 45.42°N, 16.24°E; right-lateral</dd>
+          <dd>Mw 6.46 (net 6.40); peak slip 2.2 m at 0.8 km depth near 45.42°N, 16.24°E; right-lateral</dd>
           <dt>Main caveat</dt>
           <dd>Provisional: this model fails its checks. It misses the 169 survey benchmarks by 99 mm rms, where their signal is 258 mm, with about 30% too little motion on both sides of the fault. It has about 2 m of slip at the surface, where at most 0.3 m was measured. We do not know what is missing. A second strand, as proposed by <a href="https://doi.org/10.5194/egusphere-egu23-4966">Henriquet et al. (2023)</a>, did not help</dd>
           <dt>Fault</dt>
@@ -1099,7 +1103,7 @@
           <dt>Date</dt>
           <dd>24 January 2020, 17:55 UTC; Mw 6.7 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 6.86; peak slip 2.2 m at 8 km depth; left-lateral, with four-fifths of the slip between 4 and 17 km depth. The model
+          <dd>Mw 6.86 (net 6.81); peak slip 2.2 m at 8 km depth; left-lateral, with four-fifths of the slip between 4 and 17 km depth. The model
           has no slip at the surface by assumption (see the slip figure)</dd>
           <dt>Fault</dt>
           <dd>The Pütürge segment of the East Anatolian Fault, 88 km long, dipping 73° north-west, to 25 km depth; the dip chosen by
@@ -1152,7 +1156,7 @@
           <dt>Date</dt>
           <dd>4 July 2019, 17:33 UTC, Mw 6.4, and 6 July 2019, 03:19 UTC, Mw 7.1 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.13 for the two earthquakes together, which every data set spans: 7.10 on the Mw 7.1's fault and 6.53 on
+          <dd>Mw 7.13 (net 7.07) for the two earthquakes together, which every data set spans: 7.10 (net 7.05) on the Mw 7.1's fault and 6.53 (net 6.32) on
           the Mw 6.4's north-east-striking fault; peak slip 6.2 m, near the middle of the Mw 7.1's fault at about 6 km
           depth</dd>
           <dt>Faults</dt>
@@ -1213,7 +1217,7 @@
           <dt>Date</dt>
           <dd>30 November 2018, 17:29 UTC; Mw 7.1 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Normal slip inside the subducting plate, on one of two faults: one dipping west, Mw 7.08, peak slip 0.8 m at 49 km depth, or one dipping east, Mw 7.07, peak slip 0.6 m at 47 km</dd>
+          <dd>Normal slip inside the subducting plate, on one of two faults: one dipping west, Mw 7.08 (net 7.07), peak slip 0.8 m at 49 km depth, or one dipping east, Mw 7.07 (net 7.05), peak slip 0.6 m at 47 km</dd>
           <dt>Main caveat</dt>
           <dd>Provisional. The two faults fit the data equally well, so we show both. Published studies disagree too: <a href="https://doi.org/10.1029/2019GL082041">Liu et al. (2019)</a> and <a href="https://doi.org/10.1785/0220190176">West et al. (2020)</a> lean towards the west-dipping one, <a href="https://doi.org/10.48550/arXiv.2404.05437">Lomax (2024)</a> towards the east-dipping one. The signal is at most 6 cm: the data fix the slip's position, depth, size and direction, but not its pattern</dd>
           <dt>Fault</dt>
@@ -1267,7 +1271,7 @@
           <dt>Date</dt>
           <dd>28 September 2018, 10:02 UTC; Mw 7.5 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.54; peak slip 5.9 m at 4 km depth, just south of the city of Palu; left-lateral, with 2.5&ndash;4.3 m of
+          <dd>Mw 7.54 (net 7.49); peak slip 5.9 m at 4 km depth, just south of the city of Palu; left-lateral, with 2.5&ndash;4.3 m of
           normal slip at the surface at the releasing bend near 1.2°S. The slip north of Palu bay, about a third of the total,
           is not confirmed (see the slip figure)</dd>
           <dt>Fault</dt>
@@ -1326,7 +1330,7 @@
           <dt>Date</dt>
           <dd>12 November 2017, 18:18 UTC; Mw 7.3 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.34; peak slip 4.0 m at 14 km depth; reverse and right-lateral (rake 140°). Slip of more than 1 m covers one
+          <dd>Mw 7.34 (net 7.26); peak slip 4.0 m at 14 km depth; reverse and right-lateral (rake 140°). Slip of more than 1 m covers one
           zone 50 km long, between 10 and 18 km depth; it does not reach the surface</dd>
           <dt>Fault</dt>
           <dd>One plane striking 354° and dipping 16° east, 84 km long, from 5 to 25 km depth, found by fitting one uniform
@@ -1376,7 +1380,7 @@
           <dt>Date</dt>
           <dd>13 November 2016, 11:02 UTC; Mw 7.8 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.87; peak slip 12.5 m on the Kekerengu fault at 14 km depth</dd>
+          <dd>Mw 7.87 (net 7.82); peak slip 12.5 m on the Kekerengu fault at 14 km depth</dd>
           <dt>Faults</dt>
           <dd>Six fault sheets after Xu et al. (2018), to 25 km depth: the Jordan&ndash;Kekerengu&ndash;Needles line dipping
           north-west (its north-eastern part at 70° near the surface, flattening to 20° at 25 km; its south-western part
@@ -1433,8 +1437,8 @@
           <dt>Date</dt>
           <dd>26 October 2016, 19:18 UTC, Mw 6.1 (Visso), and 30 October 2016, 06:40 UTC, Mw 6.6 (Norcia) (USGS)</dd>
           <dt>Our model</dt>
-          <dd>30 October: Mw 6.68 on three faults together; peak slip 1.9 m at 3.4 km depth on the main one, which alone has Mw 6.62.
-          26 October: Mw 6.11; peak slip 0.6 m at 2.6 km depth. Normal faulting in both</dd>
+          <dd>30 October: Mw 6.68 (net 6.55) on three faults together; peak slip 1.9 m at 3.4 km depth on the main one, which alone has Mw 6.62.
+          26 October: Mw 6.11 (net 5.83); peak slip 0.6 m at 2.6 km depth. Normal faulting in both</dd>
           <dt>Faults</dt>
           <dd>The Vettore&ndash;Bove fault, 40 km long, dipping 47° west-south-west, to 13 km depth, in both earthquakes (its northern
           22 km on 26 October). On 30 October also two smaller faults proposed by Cheloni et al. (2017): a gentle one dipping 36°
@@ -1492,9 +1496,9 @@
           <dt>Date</dt>
           <dd>16 April 2016, 23:58 UTC; Mw 7.8 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.96, which is probably too large (see the caveat); peak slip 3.6 m at 27 km below sea level near 0.1°S, 80.3°W; thrust and right-lateral, in one patch 16 to 38 km deep</dd>
+          <dd>Mw 7.96 (net 7.79), which is probably too large (see the caveat); peak slip 3.6 m at 27 km below sea level near 0.1°S, 80.3°W; thrust and right-lateral, in one patch 16 to 38 km deep</dd>
           <dt>Main caveat</dt>
-          <dd>There is only one radar view, and the nearest GNSS station is 65 km away, so slip below about 35 km is not resolved and probably inflates the size. The slip vectors summed give Mw 7.80. No data are left to test the model with</dd>
+          <dd>There is only one radar view, and the nearest GNSS station is 65 km away, so slip below about 35 km is not resolved and probably inflates the size. The net Mw, 7.79, does not count slip that cancels and is close to the USGS's. No data are left to test the model with</dd>
           <dt>Fault</dt>
           <dd>The plate interface of Slab2 (Hayes et al., 2018), 325 km along the trench, from 12 to 60 km below sea level. Slip is held at zero at its upper edge, which predicts left-out data better than an open edge</dd>
           <dt>Data</dt>
@@ -1542,7 +1546,7 @@
           <dt>Date</dt>
           <dd>14 April 2016, 12:26 and 15:03 UTC, Mw 6.2 and 6.0, and 15 April, 16:25 UTC, Mw 7.0 (USGS); 14, 15 and 16 April in Japan</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.08 for the whole sequence; peak slip 4.7 m, at the surface, of which 4.0 m right-lateral and the rest normal</dd>
+          <dd>Mw 7.08 (net 7.04) for the whole sequence; peak slip 4.7 m, at the surface, of which 4.0 m right-lateral and the rest normal</dd>
           <dt>Main caveat</dt>
           <dd>Provisional. The slip in the top 2 km is not to be trusted: the model has up to 4.0 m of right-lateral slip at the surface, where the largest of 182 offsets measured on the ground is 2.2 m. We use no data within 2 km of the fault, so the smoothing carries deeper slip up. In a synthetic test the total slip still comes back within 1%. The model also predicts only about 80% of the GNSS motion beyond 10 km, which we cannot fully explain</dd>
           <dt>Fault</dt>
@@ -1604,7 +1608,7 @@
           <dt>Date</dt>
           <dd>7 December 2015, 07:50 UTC; Mw 7.2 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.19; peak slip 3.9 m, at the surface near 38.3°N, 72.9°E; left-lateral, with four-fifths of the slip between 1 and 16 km depth</dd>
+          <dd>Mw 7.19 (net 7.15); peak slip 3.9 m, at the surface near 38.3°N, 72.9°E; left-lateral, with four-fifths of the slip between 1 and 16 km depth</dd>
           <dt>Main caveat</dt>
           <dd>The slip at the surface may be about 1 m too high: for a synthetic earthquake with 2.0 m there, the same inversion returns 3.0 m. Slip below 15 km is not resolved. The model does predict nine GNSS stations it never used to about 2 mm, where they moved about 12 mm</dd>
           <dt>Fault</dt>
@@ -1654,7 +1658,7 @@
           <dt>Date</dt>
           <dd>16 September 2015, 22:54 UTC; Mw 8.3 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 8.33; peak slip 9.0 m at the upper edge of the modelled fault, near the trench at 31.0°S, uncertain by about 2 m (see
+          <dd>Mw 8.33 (net 8.30); peak slip 9.0 m at the upper edge of the modelled fault, near the trench at 31.0°S, uncertain by about 2 m (see
           the slip figure); thrust, with four-fifths of the slip between 9 and 31 km depth</dd>
           <dt>Fault</dt>
           <dd>The plate interface of Slab2 (Hayes et al., 2018) as published, 468 km along the trench, from 8 to 60 km depth, free to
@@ -1706,7 +1710,7 @@
           <dt>Date</dt>
           <dd>25 April 2015, 06:11 UTC; Mw 7.8 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.87; peak slip 6.5 m at 7.5 km below sea level, north-east of Kathmandu; thrust. Slip of more than 1 m lies
+          <dd>Mw 7.87 (net 7.83); peak slip 6.5 m at 7.5 km below sea level, north-east of Kathmandu; thrust. Slip of more than 1 m lies
           between 5 and 13 km below sea level and does not reach the surface</dd>
           <dt>Fault</dt>
           <dd>The Main Himalayan Thrust, 230 km along a strike of 281°, from 4 to 27 km below sea level, dipping 6° north down to
