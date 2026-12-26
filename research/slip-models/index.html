@@ -31,9 +31,9 @@
       <h1>Coseismic Slip Models</h1>
 
       <div class="page-intro">
-        <p>Slip models of recent large earthquakes, inverted from space-geodetic measurements of the ground's
-        displacement: L-band interferometry from NISAR and ALOS-2, Sentinel-1 interferograms and pixel offsets,
-        Sentinel-2 optical offsets, and GNSS. Each model finds the distribution of slip on one or more fault surfaces in a layered elastic Earth.</p>
+        <p>Slip models of large earthquakes since 1992 and of smaller recent ones in California, inverted from space-geodetic
+        measurements of the ground's displacement: L-band interferometry from NISAR and ALOS-2, Sentinel-1 and ERS
+        interferograms and pixel offsets, Sentinel-2 optical offsets, and GNSS. Each model finds the distribution of slip on one or more fault surfaces in a layered elastic Earth.</p>
         <p>All models use one inversion framework
         (<a href="https://github.com/eitanrapa/SlipSolve-Python">SlipSolve-Python</a>). The Green's functions are
         exact for triangular elements in a layered crust.
@@ -54,22 +54,32 @@
         <li><a href="#panama-2026">2026 Azuero&ndash;Soná, Panama (Mw 7.7)</a></li>
         <li><a href="#kumamoto-2026">2026 Kumamoto, Japan (Mw 6.8)</a></li>
         <li><a href="#venezuela-2026">2026 San Sebastián, Venezuela (Mw 7.6)</a></li>
+        <li><a href="#redwood-valley-2026">2026 Redwood Valley, California (Mw 5.6)</a></li>
         <li><a href="#guerrero-2026">2026 Guerrero, Mexico (Mw 6.5)</a> &ndash; provisional</li>
         <li><a href="#cebu-2025">2025 Cebu, Philippines (Mw 6.9)</a> &ndash; provisional</li>
         <li><a href="#myanmar-2025">2025 Mandalay, Myanmar (Mw 7.7)</a></li>
         <li><a href="#tingri-2025">2025 Dingri, Tibet (Mw 7.1)</a></li>
+        <li><a href="#cape-mendocino-2024">2024 Cape Mendocino, California (Mw 7.0)</a></li>
         <li><a href="#hualien-2024">2024 Hualien, Taiwan (Mw 7.4)</a></li>
         <li><a href="#wushi-2024">2024 Wushi, China (Mw 7.0)</a></li>
         <li><a href="#noto-2024">2024 Noto Peninsula, Japan (Mw 7.5)</a></li>
         <li><a href="#herat-2023">2023 Herat sequence, Afghanistan (Mw 6.3, four times)</a></li>
         <li><a href="#al-haouz-2023">2023 Al Haouz, Morocco (Mw 6.8)</a></li>
+        <li><a href="#lake-almanor-2023">2023 Lake Almanor, California (Mw 5.5, 5.2)</a></li>
         <li><a href="#turkiye-2023">2023 Kahramanmaraş doublet, Türkiye (Mw 7.8, 7.7)</a></li>
+        <li><a href="#ferndale-2022">2022 Ferndale, California (Mw 6.4)</a></li>
         <li><a href="#chishang-2022">2022 Chishang and Guanshan, Taiwan (Mw 6.9, 6.5)</a></li>
         <li><a href="#abra-2022">2022 Abra, Philippines (Mw 7.0)</a> &ndash; provisional</li>
         <li><a href="#menyuan-2022">2022 Menyuan, China (Mw 6.6)</a></li>
+        <li><a href="#petrolia-2021">2021 Petrolia, California (ML 5.7, Mw 6.2)</a> &ndash; provisional</li>
         <li><a href="#nippes-2021">2021 Nippes, Haiti (Mw 7.2)</a></li>
+        <li><a href="#antelope-valley-2021">2021 Antelope Valley, California (Mw 6.0)</a></li>
+        <li><a href="#calipatria-2021">2021 Calipatria swarm, California (Mw 5.3)</a></li>
         <li><a href="#maduo-2021">2021 Maduo, China (Mw 7.3)</a></li>
         <li><a href="#petrinja-2020">2020 Petrinja, Croatia (Mw 6.4)</a> &ndash; provisional</li>
+        <li><a href="#westmorland-2020">2020 Westmorland swarm, California (Mw 4.9)</a></li>
+        <li><a href="#lone-pine-2020">2020 Lone Pine, California (Mw 5.8)</a></li>
+        <li><a href="#searles-valley-2020">2020 Searles Valley, California (Mw 5.5)</a></li>
         <li><a href="#elazig-2020">2020 Elazığ, Türkiye (Mw 6.7)</a></li>
         <li><a href="#ridgecrest-2019">2019 Ridgecrest sequence, California (Mw 6.4, 7.1)</a></li>
         <li><a href="#anchorage-2018">2018 Anchorage, Alaska (Mw 7.1)</a> &ndash; provisional</li>
@@ -82,6 +92,8 @@
         <li><a href="#sarez-2015">2015 Sarez, Tajikistan (Mw 7.2)</a></li>
         <li><a href="#illapel-2015">2015 Illapel, Chile (Mw 8.3)</a></li>
         <li><a href="#gorkha-2015">2015 Gorkha, Nepal (Mw 7.8)</a></li>
+        <li><a href="#hector-mine-1999">1999 Hector Mine, California (Mw 7.1)</a></li>
+        <li><a href="#landers-1992">1992 Landers and Big Bear, California (Mw 7.3, 6.3)</a></li>
       </ul>
 
       <article class="project" id="panama-2026">
@@ -233,6 +245,56 @@
           <figure class="slip-figure">
             <a href="../../assets/img/slip/venezuela_2026/uncertainty.webp"><img src="../../assets/img/slip/venezuela_2026/uncertainty.webp" alt="Uncertainty of slip for the 2026 San Sebastián, Venezuela earthquake" loading="lazy"></a>
             <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each track's noise covariance is fitted to its residuals by restricted maximum likelihood and propagated through the final inversion, linearised about its solution. It was computed on the scaled-contrast solve; the slip shown is the exact bimaterial re-solve on the same mesh and samples.</figcaption>
+          </figure>
+        </details>
+      </article>
+
+      <article class="project" id="redwood-valley-2026">
+        <h2>2026 Redwood Valley Earthquake, California</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>24 June 2026, 15:10 UTC; Mw 5.6 (USGS)</dd>
+          <dt>Our model</dt>
+          <dd>Mw 5.72 (net 5.72); peak slip 0.26 m at 7 km below sea level near 39.36°N, 123.20°W; right-lateral, in one patch 4 to 10 km deep</dd>
+          <dt>Main caveat</dt>
+          <dd>The slip is held to pure right-lateral motion. That predicts left-out data 12% better than leaving its direction free, but the model then misses the three nearest GNSS stations by 1 to 3 mm. The fault's dip, 43°, is gentler than the 64° of the published mechanism</dd>
+          <dt>Fault</dt>
+          <dd>One plane, 20 km long, striking 330° and dipping 43° east-north-east, from sea level to 14 km below it. It does not reach the surface</dd>
+          <dt>Data</dt>
+          <dd>Sentinel-1 tracks 115 (descending) and 035 (ascending), processed by us as time series, and 18 GNSS stations</dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/redwood_valley_2026_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.04 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/redwood_valley_2026/slip.webp"><img src="../../assets/img/slip/redwood_valley_2026/slip.webp" alt="Slip on the fault of the 2026 Redwood Valley earthquake, and the same slip on a map" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude on the fault against distance along strike from its north-north-western end and depth below sea level, with the moment magnitude and peak slip. (B) The same slip projected up to the surface on a shaded-relief map: the thick line is the fault's upper edge, at sea level, the box its outline, the dashed lines its depth, and the star the USGS epicentre.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/redwood_valley_2026/geometry.webp"><img src="../../assets/img/slip/redwood_valley_2026/geometry.webp" alt="Three-dimensional view of the fault of the 2026 Redwood Valley earthquake, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The fault in three dimensions, seen from the north-east, coloured by slip, with the mesh, its upper edge (thick line) and the hypocentre; depth not exaggerated.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: Sentinel-1 and GNSS</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/redwood_valley_2026/insar.webp"><img src="../../assets/img/slip/redwood_valley_2026/insar.webp" alt="Sentinel-1 maps of the 2026 Redwood Valley earthquake, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Sentinel-1 maps.</strong> Each track: the ground's offset at the earthquake, from our own time series of all the track's images, which end 15 weeks after it, (A) less its median and (B) with the inversion's plane removed. Red: towards the satellite. The black outline is where the model slipped more than 5 cm.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/redwood_valley_2026/gnss_offsets.webp"><img src="../../assets/img/slip/redwood_valley_2026/gnss_offsets.webp" alt="GNSS offsets of the 2026 Redwood Valley earthquake, observed and predicted by the model" loading="lazy"></a>
+            <figcaption><strong>GNSS.</strong> Horizontal offsets observed (black) and predicted by the final model (red). The offsets come from daily positions (our own solutions, SOPAC's and the Nevada Geodetic Laboratory's). The stations kept moving after the earthquake: if that motion has the earthquake's own slip pattern, it had reached about 63% of it by day 171.</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/redwood_valley_2026/fits_phase.webp"><img src="../../assets/img/slip/redwood_valley_2026/fits_phase.webp" alt="Data, model and residual for the 2026 Redwood Valley earthquake: Sentinel-1" loading="lazy"></a>
+            <figcaption><strong>Fits.</strong> Each track's samples: (A) the data with the inversion's plane removed, (B) the model's fault part and (C) the residual, with its rms. Beside the fault the misfit is no larger than on dates without an earthquake. The radar alone, without the stations, gives the same size (net Mw 5.75).</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/redwood_valley_2026/uncertainty.webp"><img src="../../assets/img/slip/redwood_valley_2026/uncertainty.webp" alt="Uncertainty of slip for the 2026 Redwood Valley earthquake" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each track's noise is taken as measured on its residual beyond 10 km of the fault (2 mm, correlated over 5.5&ndash;11.5 km) and propagated through the final inversion, linearised about its solution. It does not include the fault's angles, the crust or the smoothing. Dip slip is held at zero, which is why half of the parameters sit on a bound.</figcaption>
           </figure>
         </details>
       </article>
@@ -462,6 +524,56 @@
           <figure class="slip-figure">
             <a href="../../assets/img/slip/tingri_2025/uncertainty.webp"><img src="../../assets/img/slip/tingri_2025/uncertainty.webp" alt="Uncertainty of slip for the 2025 Dingri, Tibet earthquake" loading="lazy"></a>
             <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each track's noise covariance is fitted to its residuals by restricted maximum likelihood and propagated through the final inversion, linearised about its solution. For ALOS-2's interferogram and azimuth offsets that fit was not stable, and their noise is taken as independent at their residual rms, which leaves out correlated noise: a lower bound there.</figcaption>
+          </figure>
+        </details>
+      </article>
+
+      <article class="project" id="cape-mendocino-2024">
+        <h2>2024 Offshore Cape Mendocino Earthquake, California</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>5 December 2024, 18:44 UTC; Mw 7.0 (USGS)</dd>
+          <dt>Our model</dt>
+          <dd>Mw 7.19 (net 7.13); peak slip 2.6 m at the sea floor near 40.42°N, 124.92°W; right-lateral, with a smaller part that lifts the southern side, mostly in the top 23 km</dd>
+          <dt>Main caveat</dt>
+          <dd>All the data are on land, at one end of the fault, so how far offshore the slip reaches is poorly known: on a fault drawn 20 km longer at sea, which predicts left-out data 5% worse, the middle of the slip moves 9 km farther out and the peak drops to 2.4 m, with the same size. The part that lifts the southern side is larger than the seismic solutions allow. Under land, 7 to 18 km deep, up to 0.5 m of slip goes the wrong way (left-lateral) and is probably not real</dd>
+          <dt>Fault</dt>
+          <dd>One plane along the Mendocino fault zone, 110 km long, striking 101° and dipping 75° south, from the sea floor to 32 km depth; seismic solutions are steeper, 88 to 90°. Under land it is held at zero slip at the surface, because the radar images beside it show no break there</dd>
+          <dt>Data</dt>
+          <dd>Sentinel-1 tracks 115 (descending) and 035 (ascending), processed by us as time series, and 77 GNSS stations</dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/mendocino_2024_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.01 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/mendocino_2024/slip.webp"><img src="../../assets/img/slip/mendocino_2024/slip.webp" alt="Slip on the fault of the 2024 Cape Mendocino earthquake, and a map of the fault" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude on the fault against distance along strike from its eastern end, under land, and depth, with the moment magnitude and peak slip. (B) The fault's line at the surface on a shaded-relief map, its bottom edge dashed, with the USGS epicentre.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/mendocino_2024/geometry.webp"><img src="../../assets/img/slip/mendocino_2024/geometry.webp" alt="Three-dimensional view of the fault of the 2024 Cape Mendocino earthquake, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The fault in three dimensions, seen from the south, coloured by slip, with the mesh, its upper edge (thick line), the coastline and the hypocentre; depth not exaggerated.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: Sentinel-1 and GNSS</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/mendocino_2024/insar.webp"><img src="../../assets/img/slip/mendocino_2024/insar.webp" alt="Sentinel-1 maps of the 2024 Cape Mendocino earthquake, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Sentinel-1 maps.</strong> Each track: the ground's offset at the earthquake, from our own time series of all the track's images, (A) less its median and (B) with the inversion's plane removed. Red: towards the satellite. The black line is the fault. On track 115, the ground around station P163 is not used.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/mendocino_2024/gnss_offsets.webp"><img src="../../assets/img/slip/mendocino_2024/gnss_offsets.webp" alt="GNSS offsets of the 2024 Cape Mendocino earthquake, observed and predicted by the model" loading="lazy"></a>
+            <figcaption><strong>GNSS.</strong> Horizontal offsets observed (black) and predicted by the final model (red); an arrow with a number is drawn shorter than it is. When one station at a time is hidden, the model misses its horizontal offset by 5.5 mm (rms, within 170 km of the epicentre), and interpolating between its neighbours by 7.8 mm; the model misses the two nearest stations most, by 20 and 23 mm. The offsets come from daily positions (our own solutions, SOPAC's and the Nevada Geodetic Laboratory's). The stations moved on in the following year, as if the fault had slipped by another Mw 6.8, a quarter of the earthquake's moment; that is not part of this model.</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/mendocino_2024/fits_phase.webp"><img src="../../assets/img/slip/mendocino_2024/fits_phase.webp" alt="Data, model and residual for the 2024 Cape Mendocino earthquake: Sentinel-1" loading="lazy"></a>
+            <figcaption><strong>Fits.</strong> Each track's samples: (A) the data with the inversion's plane removed, (B) the model's fault part and (C) the residual, with its rms. The size and the slip offshore rest on the stations: the radar alone cannot tell them, because all of it lies beside the eastern end of the fault.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/mendocino_2024/uncertainty.webp"><img src="../../assets/img/slip/mendocino_2024/uncertainty.webp" alt="Uncertainty of slip for the 2024 Cape Mendocino earthquake" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each track's noise is taken as measured on its residual beyond 10 km of the fault (2 mm, correlated over 7.5&ndash;11.5 km) and propagated through the final inversion, linearised about its solution. It does not include the fault's angles, the crust or the smoothing. Those matter more here than the noise does.</figcaption>
           </figure>
         </details>
       </article>
@@ -714,6 +826,56 @@
         </details>
       </article>
 
+      <article class="project" id="lake-almanor-2023">
+        <h2>2023 Lake Almanor Earthquakes, California</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>11 May 2023, 23:19 UTC, Mw 5.5, and 12 May 2023, 10:18 UTC, Mw 5.2 (USGS)</dd>
+          <dt>Our model</dt>
+          <dd>Mw 5.65 (net 5.49) for the two together; peak slip 0.15 m at 8 km below sea level near 40.22°N, 121.11°W; normal slip with a smaller right-lateral part, 3 to 10 km deep</dd>
+          <dt>Main caveat</dt>
+          <dd>Only one radar track sees the earthquakes, its edge runs over the epicentre, and only one GNSS station is near (15 km). The slip's depth is poorly known, and the two earthquakes, eleven hours apart, cannot be separated. The peak could be 0.12 to 0.22 m, depending on how strongly sideways slip is smoothed; the net Mw stays between 5.44 and 5.52</dd>
+          <dt>Fault</dt>
+          <dd>One plane for both, 18 km long, striking 304° and dipping 50° north-east, from sea level to 13 km below it. It does not reach the surface. The plane dipping south-west fits worse</dd>
+          <dt>Data</dt>
+          <dd>Sentinel-1 track 115 (descending), processed by us as a time series, and 6 GNSS stations</dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/lake_almanor_2023_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.02 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/lake_almanor_2023/slip.webp"><img src="../../assets/img/slip/lake_almanor_2023/slip.webp" alt="Slip on the fault of the 2023 Lake Almanor earthquakes, and the same slip on a map" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude on the fault against distance along strike from its north-western end and depth below sea level, with the moment magnitude and peak slip. (B) The same slip projected up to the surface on a shaded-relief map: the thick line is the fault's upper edge, at sea level (about 1.4 km below the ground), the box its outline, the dashed lines its depth, and the stars the USGS epicentres. The fainter slip to the north-west, about 0.06 m, is three to five times its uncertainty.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/lake_almanor_2023/geometry.webp"><img src="../../assets/img/slip/lake_almanor_2023/geometry.webp" alt="Three-dimensional view of the fault of the 2023 Lake Almanor earthquakes, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The fault in three dimensions, seen from the north-north-east, coloured by slip, with the mesh, its upper edge (thick line), the lake's shore and the two hypocentres; depth not exaggerated.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: Sentinel-1 and GNSS</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/lake_almanor_2023/insar.webp"><img src="../../assets/img/slip/lake_almanor_2023/insar.webp" alt="Sentinel-1 map of the 2023 Lake Almanor earthquakes, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Sentinel-1 map.</strong> Track 115: the ground's offset at the earthquake, from our own time series of all the track's images, (A) less its median and (B) with the inversion's plane removed. Red: towards the satellite. The track ends at the epicentre, so only the western half of the ground's motion is seen. The black outline is where the model slipped more than 8 cm.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/lake_almanor_2023/gnss_offsets.webp"><img src="../../assets/img/slip/lake_almanor_2023/gnss_offsets.webp" alt="GNSS offsets of the 2023 Lake Almanor earthquakes, observed and predicted by the model" loading="lazy"></a>
+            <figcaption><strong>GNSS.</strong> Horizontal offsets observed (black) and predicted by the final model (red). They are 1 to 3 mm. The offsets come from daily positions (our own solutions, SOPAC's and the Nevada Geodetic Laboratory's).</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/lake_almanor_2023/fits_phase.webp"><img src="../../assets/img/slip/lake_almanor_2023/fits_phase.webp" alt="Data, model and residual for the 2023 Lake Almanor earthquakes: Sentinel-1" loading="lazy"></a>
+            <figcaption><strong>Fits.</strong> The track's samples: (A) the data with the inversion's plane removed, (B) the model's fault part and (C) the residual, with its rms. The misfit is within what dates without an earthquake give.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/lake_almanor_2023/uncertainty.webp"><img src="../../assets/img/slip/lake_almanor_2023/uncertainty.webp" alt="Uncertainty of slip for the 2023 Lake Almanor earthquakes" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. The track's noise is taken as measured on its residual beyond 10 km of the fault (2 mm, correlated over 4.5 km) and propagated through the final inversion, linearised about its solution. It does not include the fault's angles, the crust or the smoothing.</figcaption>
+          </figure>
+        </details>
+      </article>
+
       <article class="project" id="turkiye-2023">
         <h2>2023 Kahramanmaraş Earthquake Doublet, Türkiye</h2>
         <hr>
@@ -778,6 +940,56 @@
           <figure class="slip-figure">
             <a href="../../assets/img/slip/turkiye_2023/uncertainty.webp"><img src="../../assets/img/slip/turkiye_2023/uncertainty.webp" alt="Uncertainty of slip for the 2023 Kahramanmaraş earthquake doublet" loading="lazy"></a>
             <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each series' noise is taken as measured on its residual beyond 10 km of the faults (interferograms 2&ndash;14 mm, correlated over 7.5&ndash;46.5 km; Sentinel-1 offsets 0.17&ndash;0.89 m, over 1.5 km; Sentinel-2 offsets 0.57&ndash;0.95 m, over 11&ndash;15 km), each GNSS set independent at its residual rms, and propagated through the final inversion, linearised about its solution. It does not include the choices of geometry and crust.</figcaption>
+          </figure>
+        </details>
+      </article>
+
+      <article class="project" id="ferndale-2022">
+        <h2>2022 Ferndale Earthquake, California</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>20 December 2022, 10:34 UTC; Mw 6.4 (USGS)</dd>
+          <dt>Our model</dt>
+          <dd>Mw 6.56 (net 6.50); peak slip 0.40 m at 21 km depth near 40.54°N, 124.40°W; left-lateral, mostly 16 to 29 km deep</dd>
+          <dt>Main caveat</dt>
+          <dd>The size rests on the GNSS stations. The radar maps show only half to three quarters of the motion that the stations and the model give, because winter images of this forest lose part of it. The peak is not settled: with a longer fault at the seaward end, which predicts left-out data equally well, it drops to 0.30 m and moves 9 km offshore, while the size stays the same</dd>
+          <dt>Fault</dt>
+          <dd>One plane inside the subducting plate, 60 km long, striking 253° and dipping 80° north-north-west, from 10 to 34 km depth</dd>
+          <dt>Data</dt>
+          <dd>Sentinel-1 tracks 013 and 115 (descending) and 108 (ascending), processed by us as time series, and 33 GNSS stations</dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/ferndale_2022_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.02 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/ferndale_2022/slip.webp"><img src="../../assets/img/slip/ferndale_2022/slip.webp" alt="Slip on the fault of the 2022 Ferndale earthquake, and a map of its upper edge" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude on the fault against distance along strike from its south-western end and depth, with the moment magnitude and peak slip. (B) The fault's upper edge, at 10 km depth, on a shaded-relief map, thick where the fault slipped more than 0.1 m below, with the USGS epicentre.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/ferndale_2022/geometry.webp"><img src="../../assets/img/slip/ferndale_2022/geometry.webp" alt="Three-dimensional view of the fault of the 2022 Ferndale earthquake, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The fault in three dimensions, seen from the south-south-east, coloured by slip, with the mesh, its upper edge (thick line), the coastline and the hypocentre; depth not exaggerated.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: Sentinel-1 and GNSS</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/ferndale_2022/insar.webp"><img src="../../assets/img/slip/ferndale_2022/insar.webp" alt="Sentinel-1 maps of the 2022 Ferndale earthquake, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Sentinel-1 maps.</strong> Each track: the ground's offset at the earthquake, from our own time series of all the track's images, (A) less its median and (B) with the inversion's plane removed. Red: towards the satellite. The black line is the fault's upper edge, where it slipped more than 0.1 m below. Blank ground inside a map is where the series is unreliable.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/ferndale_2022/gnss_offsets.webp"><img src="../../assets/img/slip/ferndale_2022/gnss_offsets.webp" alt="GNSS offsets of the 2022 Ferndale earthquake, observed and predicted by the model" loading="lazy"></a>
+            <figcaption><strong>GNSS.</strong> Horizontal offsets observed (black) and predicted by the final model (red); an arrow with a number is drawn shorter than it is. Station P161, which moved two to three times as far as the model and as the radar around it, is left out. When one station at a time is hidden, the model misses its horizontal offset by 1.9 mm, and interpolating between its neighbours by 3.2 mm. The offsets come from daily positions (our own solutions, SOPAC's and the Nevada Geodetic Laboratory's).</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/ferndale_2022/fits_phase.webp"><img src="../../assets/img/slip/ferndale_2022/fits_phase.webp" alt="Data, model and residual for the 2022 Ferndale earthquake: Sentinel-1" loading="lazy"></a>
+            <figcaption><strong>Fits.</strong> Each track's samples: (A) the data with the inversion's plane removed, (B) the model's fault part and (C) the residual, with its rms.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/ferndale_2022/uncertainty.webp"><img src="../../assets/img/slip/ferndale_2022/uncertainty.webp" alt="Uncertainty of slip for the 2022 Ferndale earthquake" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each track's noise is taken as measured on its residual beyond 10 km of the fault (2&ndash;3 mm, correlated over 4.5&ndash;6.5 km), the GNSS noise as 1.3 times its assigned error, and propagated through the final inversion, linearised about its solution. It does not include the fault's angles, the crust or the smoothing.</figcaption>
           </figure>
         </details>
       </article>
@@ -935,6 +1147,56 @@
         </details>
       </article>
 
+      <article class="project" id="petrolia-2021">
+        <h2>2021 Petrolia Earthquakes, California</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>20 December 2021, 20:10 UTC: two earthquakes 11 seconds apart, ML 5.7 and Mw 6.2 (USGS)</dd>
+          <dt>Our model</dt>
+          <dd>Mw 6.36 (net 6.27) for the two together; peak slip 0.13 m at 18 km depth near 40.29°N, 124.51°W, on the offshore fault, and 0.11 m on the onshore one</dd>
+          <dt>Main caveat</dt>
+          <dd>Provisional. No station moved more than about 6 mm, and the radar maps look the same with and without the model. Take the size and the rough place of the slip from it, not the pattern. Which of the second earthquake's two possible planes slipped is not settled either; the net Mw is between 6.1 and 6.3 for both</dd>
+          <dt>Fault</dt>
+          <dd>Two planes. Offshore, along the Mendocino transform: 50 km long, striking 99° and vertical, from 5 to 33 km depth, mostly right-lateral (the first earthquake). Onshore, inside the subducting plate: 40 km long, striking 213° and nearly vertical, from 8 to 40 km depth (the second)</dd>
+          <dt>Data</dt>
+          <dd>Sentinel-1 tracks 013 and 115 (descending), processed by us as time series, and 36 GNSS stations</dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/petrolia_2021_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.03 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/petrolia_2021/slip.webp"><img src="../../assets/img/slip/petrolia_2021/slip.webp" alt="Slip on the two faults of the 2021 Petrolia earthquakes, and a map of their upper edges" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude on each fault against distance along strike, from the eastern end of the offshore fault and the south-western end of the onshore one, and depth, with each fault's moment magnitude and peak slip. (B) The faults' upper edges, at 5 km (offshore, black) and 8 km depth (onshore, red), on a shaded-relief map, thick where they slipped more than 5 cm below, with the epicentres of the two earthquakes.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/petrolia_2021/geometry.webp"><img src="../../assets/img/slip/petrolia_2021/geometry.webp" alt="Three-dimensional view of the two faults of the 2021 Petrolia earthquakes, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The two faults in three dimensions, seen from the south-south-east, coloured by slip, with the mesh, their upper edges (thick lines), the coastline and the two hypocentres; depth not exaggerated.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: Sentinel-1 and GNSS</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/petrolia_2021/insar.webp"><img src="../../assets/img/slip/petrolia_2021/insar.webp" alt="Sentinel-1 maps of the 2021 Petrolia earthquakes, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Sentinel-1 maps.</strong> Each track: the ground's offset at the earthquakes, from our own time series of all the track's images, (A) less its median and (B) with the inversion's plane removed. Red: towards the satellite. The black lines are the faults' upper edges, where they slipped more than 5 cm below.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/petrolia_2021/gnss_offsets.webp"><img src="../../assets/img/slip/petrolia_2021/gnss_offsets.webp" alt="GNSS offsets of the 2021 Petrolia earthquakes, observed and predicted by the model" loading="lazy"></a>
+            <figcaption><strong>GNSS.</strong> Horizontal offsets observed (black) and predicted by the final model (red). The offsets come from daily positions (our own solutions, SOPAC's and the Nevada Geodetic Laboratory's).</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/petrolia_2021/fits_phase.webp"><img src="../../assets/img/slip/petrolia_2021/fits_phase.webp" alt="Data, model and residual for the 2021 Petrolia earthquakes: Sentinel-1" loading="lazy"></a>
+            <figcaption><strong>Fits.</strong> Each track's samples: (A) the data with the inversion's plane removed, (B) the model's fault part and (C) the residual, with its rms. The motion the model gives is no larger than the maps' noise.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/petrolia_2021/uncertainty.webp"><img src="../../assets/img/slip/petrolia_2021/uncertainty.webp" alt="Uncertainty of slip for the 2021 Petrolia earthquakes" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each track's noise is taken as measured on its residual beyond 10 km of the faults (2 mm, correlated over 7.5&ndash;10.5 km) and propagated through the final inversion, linearised about its solution. It does not include the fault's angles, the crust or the smoothing. How the slip is shared between the two faults is less certain than the figure shows.</figcaption>
+          </figure>
+        </details>
+      </article>
+
       <article class="project" id="nippes-2021">
         <h2>2021 Nippes Earthquake, Haiti</h2>
         <hr>
@@ -981,6 +1243,106 @@
           <figure class="slip-figure">
             <a href="../../assets/img/slip/nippes_2021/uncertainty.webp"><img src="../../assets/img/slip/nippes_2021/uncertainty.webp" alt="Uncertainty of slip for the 2021 Nippes earthquake" loading="lazy"></a>
             <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each map's noise is taken as measured on its residual beyond 10 km of the faults (8&ndash;33 mm, correlated over 2.5&ndash;14.5 km) and the GNSS noise as 2.6 times its assigned error, which is what the misfit shows. Both are propagated through the final inversion, linearised about its solution. It does not include the faults' positions and dips, the crust, the smoothing, or the maps' disagreement near the faults.</figcaption>
+          </figure>
+        </details>
+      </article>
+
+      <article class="project" id="antelope-valley-2021">
+        <h2>2021 Antelope Valley Earthquake, California</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>8 July 2021, 22:49 UTC; Mw 6.0 (USGS)</dd>
+          <dt>Our model</dt>
+          <dd>Mw 6.00 (net 5.93); peak slip 0.41 m at 7 km below sea level near 38.48°N, 119.50°W; normal slip with a right-lateral part, 4 to 10 km deep</dd>
+          <dt>Main caveat</dt>
+          <dd>A plane dipping west fits the maps about as well. The one used, dipping east, was chosen because the relocated aftershocks lie on it. Each radar track stops near the epicentre, so the ground right above the fault is seen from one side only</dd>
+          <dt>Fault</dt>
+          <dd>One plane, 22 km long, striking 356° and dipping 43° east, from sea level to 13 km below it. It does not reach the surface. Strikes of 350&ndash;357° and dips of 36&ndash;48° fit nearly as well, with Mw 5.91 to 6.04</dd>
+          <dt>Data</dt>
+          <dd>Sentinel-1 tracks 042 (descending) and 137 (ascending), processed by us as time series, and 12 GNSS stations</dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/antelope_valley_2021_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.04 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/antelope_valley_2021/slip.webp"><img src="../../assets/img/slip/antelope_valley_2021/slip.webp" alt="Slip on the fault of the 2021 Antelope Valley earthquake, and the same slip on a map" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude on the fault against distance along strike from its northern end and depth below sea level, with the moment magnitude and peak slip. (B) The same slip projected up to the surface on a shaded-relief map: the thick line is the fault's upper edge, at sea level, the box its outline, the dashed lines its depth, and the star the USGS epicentre.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/antelope_valley_2021/geometry.webp"><img src="../../assets/img/slip/antelope_valley_2021/geometry.webp" alt="Three-dimensional view of the fault of the 2021 Antelope Valley earthquake, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The fault in three dimensions, seen from the east-north-east, coloured by slip, with the mesh, its upper edge (thick line) and the hypocentre; depth not exaggerated.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: Sentinel-1 and GNSS</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/antelope_valley_2021/insar.webp"><img src="../../assets/img/slip/antelope_valley_2021/insar.webp" alt="Sentinel-1 maps of the 2021 Antelope Valley earthquake, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Sentinel-1 maps.</strong> Each track: the ground's offset at the earthquake, from our own time series of all the track's images, (A) less its median and (B) with the inversion's plane removed. Red: towards the satellite. Track 137 ends at the epicentre and track 042 a few kilometres east of it. The black outline is where the model slipped more than 0.1 m.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/antelope_valley_2021/gnss_offsets.webp"><img src="../../assets/img/slip/antelope_valley_2021/gnss_offsets.webp" alt="GNSS offsets of the 2021 Antelope Valley earthquake, observed and predicted by the model" loading="lazy"></a>
+            <figcaption><strong>GNSS.</strong> Horizontal offsets observed (black) and predicted by the final model (red). The offsets come from daily positions (our own solutions, SOPAC's and the Nevada Geodetic Laboratory's).</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/antelope_valley_2021/fits_phase.webp"><img src="../../assets/img/slip/antelope_valley_2021/fits_phase.webp" alt="Data, model and residual for the 2021 Antelope Valley earthquake: Sentinel-1" loading="lazy"></a>
+            <figcaption><strong>Fits.</strong> Each track's samples: (A) the data with the inversion's plane removed, (B) the model's fault part and (C) the residual, with its rms. The misfit is no larger than on dates without an earthquake. The radar alone, without the stations, gives the same size (net Mw 5.94) and predicts the stations within their errors.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/antelope_valley_2021/uncertainty.webp"><img src="../../assets/img/slip/antelope_valley_2021/uncertainty.webp" alt="Uncertainty of slip for the 2021 Antelope Valley earthquake" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each track's noise is taken as measured on its residual beyond 10 km of the fault (2&ndash;3 mm, correlated over 4.5&ndash;6.5 km) and propagated through the final inversion, linearised about its solution. It does not include the fault's angles, the crust or the smoothing.</figcaption>
+          </figure>
+        </details>
+      </article>
+
+      <article class="project" id="calipatria-2021">
+        <h2>2021 Calipatria Earthquake Swarm, California</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>5 June 2021; the largest earthquake, Mw 5.3 (USGS), at 17:55 UTC</dd>
+          <dt>Our model</dt>
+          <dd>Mw 5.46 (net 5.45) for the whole swarm; peak slip 0.47 m at 3 km depth near 33.12°N, 115.63°W, on the left-lateral fault, and 0.37 m on the right-lateral one; 2 to 5 km deep on both</dd>
+          <dt>Main caveat</dt>
+          <dd>The size rests on the GNSS stations: the radar alone gives a net Mw of only 5.12 and does not predict them. The largest slip is not settled, 0.37 to 0.67 m, because it depends on how close to the surface the faults may slip; the size does not. The stations beyond 10 km moved only 0.76 times what the model gives them</dd>
+          <dt>Fault</dt>
+          <dd>Two crossing planes, as the relocated earthquakes show: a right-lateral one, 28 km long, striking 170° and dipping 82° west, and a left-lateral one, 16 km long, striking 64° and dipping 86° south-south-east; both from 1.5 to 9 km depth. Each may slip only in its own direction</dd>
+          <dt>Data</dt>
+          <dd>Sentinel-1 tracks 166 (ascending) and 173 (descending), processed by us as time series, and 42 GNSS stations</dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/calipatria_2021_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.04 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/calipatria_2021/slip.webp"><img src="../../assets/img/slip/calipatria_2021/slip.webp" alt="Slip on the two faults of the 2021 Calipatria swarm, and a map of their upper edges" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude on each fault against distance along strike, from the northern end of the right-lateral fault and the east-north-eastern end of the left-lateral one, and depth, with each fault's moment magnitude and peak slip. (B) The faults' upper edges, at 1.5 km depth, on a shaded-relief map, thick where they slipped more than 0.1 m below, with the USGS epicentre of the largest earthquake. The crust used holds the Salton Trough's soft sediments, which the data need.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/calipatria_2021/geometry.webp"><img src="../../assets/img/slip/calipatria_2021/geometry.webp" alt="Three-dimensional view of the two faults of the 2021 Calipatria swarm, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The two faults in three dimensions, seen from the south-south-west, coloured by slip, with the mesh, their upper edges (thick lines), the shore of the Salton Sea and the hypocentre of the largest earthquake; depth not exaggerated.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: Sentinel-1 and GNSS</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/calipatria_2021/insar.webp"><img src="../../assets/img/slip/calipatria_2021/insar.webp" alt="Sentinel-1 maps of the 2021 Calipatria swarm, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Sentinel-1 maps.</strong> Each track: the ground's offset at the swarm, from our own time series of all the track's images (one year on each side), (A) less its median and (B) with the inversion's plane removed. Red: towards the satellite. The black lines are the faults' upper edges, where they slipped more than 0.1 m below.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/calipatria_2021/gnss_offsets.webp"><img src="../../assets/img/slip/calipatria_2021/gnss_offsets.webp" alt="GNSS offsets of the 2021 Calipatria swarm, observed and predicted by the model" loading="lazy"></a>
+            <figcaption><strong>GNSS.</strong> Horizontal offsets observed (black) and predicted by the final model (red). The offsets come from daily positions (our own solutions, SOPAC's and the Nevada Geodetic Laboratory's).</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/calipatria_2021/fits_phase.webp"><img src="../../assets/img/slip/calipatria_2021/fits_phase.webp" alt="Data, model and residual for the 2021 Calipatria swarm: Sentinel-1" loading="lazy"></a>
+            <figcaption><strong>Fits.</strong> Each track's samples: (A) the data with the inversion's plane removed, (B) the model's fault part and (C) the residual, with its rms.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/calipatria_2021/uncertainty.webp"><img src="../../assets/img/slip/calipatria_2021/uncertainty.webp" alt="Uncertainty of slip for the 2021 Calipatria swarm" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each track's noise is taken as measured on its residual beyond 10 km of the faults (2&ndash;3 mm, correlated over 7.5&ndash;11.5 km) and propagated through the final inversion, linearised about its solution. It does not include the fault's angles, the crust or the smoothing. Dip slip is held at zero, which is why half of the parameters sit on a bound.</figcaption>
           </figure>
         </details>
       </article>
@@ -1092,6 +1454,156 @@
           <figure class="slip-figure">
             <a href="../../assets/img/slip/petrinja_2020/uncertainty.webp"><img src="../../assets/img/slip/petrinja_2020/uncertainty.webp" alt="Uncertainty of slip for the 2020 Petrinja earthquake" loading="lazy"></a>
             <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each interferogram's noise is taken as measured on its residual beyond 10 km of the fault (3&ndash;8 mm, correlated over 11.5&ndash;17.5 km), and the benchmarks' and GNSS noise as 2.0 and 1.7 times their assigned errors, which is what the misfits show. All are propagated through the final inversion, linearised about its solution. It does not include whatever is missing from the model, which matters far more.</figcaption>
+          </figure>
+        </details>
+      </article>
+
+      <article class="project" id="westmorland-2020">
+        <h2>2020 Westmorland Earthquake Swarm, California</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>30 September 2020; the largest earthquake, Mw 4.9 (USGS), at 00:31 UTC on 1 October</dd>
+          <dt>Our model</dt>
+          <dd>Mw 5.27 (net 5.24) for the whole swarm; peak slip 0.11 m at 3 km depth near 33.05°N, 115.58°W, on the left-lateral fault, and 0.09 m on the right-lateral one; 2 to 6 km deep on both</dd>
+          <dt>Main caveat</dt>
+          <dd>Most of this motion was not earthquakes: Sirorattanakul et al. (<a href="https://pubs.usgs.gov/publication/70240115">2022</a>) found a slow slip event of about the same size (Mw 5.2) that began hours before the swarm. The radar alone gives a net Mw of 4.94, and the stations bring it to 5.24</dd>
+          <dt>Fault</dt>
+          <dd>Two crossing planes, as the relocated earthquakes show, each 14 km long and from 1 to 9 km depth: a right-lateral one striking 336° and dipping 82° east-north-east, whose eastern side also dropped, and a left-lateral one striking 71° and dipping 76° south-south-east. Each may slip only one way along strike and one way up or down, which predicts left-out data better than free slip</dd>
+          <dt>Data</dt>
+          <dd>Sentinel-1 tracks 166 (ascending) and 173 (descending), processed by us as time series, and 43 GNSS stations</dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/westmorland_2020_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.03 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/westmorland_2020/slip.webp"><img src="../../assets/img/slip/westmorland_2020/slip.webp" alt="Slip on the two faults of the 2020 Westmorland swarm, and a map of their upper edges" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude on each fault against distance along strike, from the south-south-eastern end of the right-lateral fault and the east-north-eastern end of the left-lateral one, and depth, with each fault's moment magnitude and peak slip. (B) The faults' upper edges, at 1 km depth, on a shaded-relief map, thick where they slipped more than 3 cm below, with the USGS epicentre of the largest earthquake.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/westmorland_2020/geometry.webp"><img src="../../assets/img/slip/westmorland_2020/geometry.webp" alt="Three-dimensional view of the two faults of the 2020 Westmorland swarm, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The two faults in three dimensions, seen from the south-south-west, coloured by slip, with the mesh, their upper edges (thick lines), the shore of the Salton Sea and the hypocentre of the largest earthquake, below the faults; depth not exaggerated.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: Sentinel-1 and GNSS</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/westmorland_2020/insar.webp"><img src="../../assets/img/slip/westmorland_2020/insar.webp" alt="Sentinel-1 maps of the 2020 Westmorland swarm, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Sentinel-1 maps.</strong> Each track: the ground's offset at the swarm, from our own time series of all the track's images, (A) less its median and (B) with the inversion's plane removed. Red: towards the satellite. The black lines are the faults' upper edges, where they slipped more than 3 cm below.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/westmorland_2020/gnss_offsets.webp"><img src="../../assets/img/slip/westmorland_2020/gnss_offsets.webp" alt="GNSS offsets of the 2020 Westmorland swarm, observed and predicted by the model" loading="lazy"></a>
+            <figcaption><strong>GNSS.</strong> Horizontal offsets observed (black) and predicted by the final model (red). The offsets come from daily positions (our own solutions, SOPAC's and the Nevada Geodetic Laboratory's).</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/westmorland_2020/fits_phase.webp"><img src="../../assets/img/slip/westmorland_2020/fits_phase.webp" alt="Data, model and residual for the 2020 Westmorland swarm: Sentinel-1" loading="lazy"></a>
+            <figcaption><strong>Fits.</strong> Each track's samples: (A) the data with the inversion's plane removed, (B) the model's fault part and (C) the residual, with its rms.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/westmorland_2020/uncertainty.webp"><img src="../../assets/img/slip/westmorland_2020/uncertainty.webp" alt="Uncertainty of slip for the 2020 Westmorland swarm" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each track's noise is taken as measured on its residual beyond 10 km of the faults (2&ndash;3 mm, correlated over 6.5 km) and propagated through the final inversion, linearised about its solution. It does not include the fault's angles, the crust or the smoothing. Where slip is held at zero by its allowed direction, the figure shows no error for it.</figcaption>
+          </figure>
+        </details>
+      </article>
+
+      <article class="project" id="lone-pine-2020">
+        <h2>2020 Lone Pine Earthquake, California</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>24 June 2020, 17:40 UTC; Mw 5.8 (USGS)</dd>
+          <dt>Our model</dt>
+          <dd>Mw 5.69 (net 5.68); peak slip 0.15 m at 8 km below sea level near 36.44°N, 117.95°W; normal and right-lateral slip in about equal parts, 3 to 11 km deep</dd>
+          <dt>Main caveat</dt>
+          <dd>There is only one radar view, and with it a plane dipping west fits about as well. The one used, dipping east, was chosen because the relocated aftershocks favour it</dd>
+          <dt>Fault</dt>
+          <dd>One plane, 20 km long, striking 337° and dipping 54° east-north-east, from sea level to 14 km below it. It does not reach the surface</dd>
+          <dt>Data</dt>
+          <dd>Sentinel-1 track 144 (descending), processed by us as a time series, and 9 GNSS stations</dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/lone_pine_2020_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.03 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/lone_pine_2020/slip.webp"><img src="../../assets/img/slip/lone_pine_2020/slip.webp" alt="Slip on the fault of the 2020 Lone Pine earthquake, and the same slip on a map" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude on the fault against distance along strike from its north-north-western end and depth below sea level, with the moment magnitude and peak slip. (B) The same slip projected up to the surface on a shaded-relief map: the thick line is the fault's upper edge, at sea level, the box its outline, the dashed lines its depth, and the star the USGS epicentre.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/lone_pine_2020/geometry.webp"><img src="../../assets/img/slip/lone_pine_2020/geometry.webp" alt="Three-dimensional view of the fault of the 2020 Lone Pine earthquake, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The fault in three dimensions, seen from the east-north-east, coloured by slip, with the mesh, its upper edge (thick line) and the hypocentre; depth not exaggerated.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: Sentinel-1 and GNSS</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/lone_pine_2020/insar.webp"><img src="../../assets/img/slip/lone_pine_2020/insar.webp" alt="Sentinel-1 map of the 2020 Lone Pine earthquake, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Sentinel-1 map.</strong> Track 144: the ground's offset at the earthquake, from our own time series of all the track's images (one year on each side), (A) less its median and (B) with the inversion's plane removed. Red: towards the satellite. The black outline is where the model slipped more than 5 cm.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/lone_pine_2020/gnss_offsets.webp"><img src="../../assets/img/slip/lone_pine_2020/gnss_offsets.webp" alt="GNSS offsets of the 2020 Lone Pine earthquake, observed and predicted by the model" loading="lazy"></a>
+            <figcaption><strong>GNSS.</strong> Horizontal offsets observed (black) and predicted by the final model (red). The offsets come from daily positions (our own solutions, SOPAC's and the Nevada Geodetic Laboratory's).</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/lone_pine_2020/fits_phase.webp"><img src="../../assets/img/slip/lone_pine_2020/fits_phase.webp" alt="Data, model and residual for the 2020 Lone Pine earthquake: Sentinel-1" loading="lazy"></a>
+            <figcaption><strong>Fits.</strong> The track's samples: (A) the data with the inversion's plane removed, (B) the model's fault part and (C) the residual, with its rms. The misfit is no larger than on dates without an earthquake.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/lone_pine_2020/uncertainty.webp"><img src="../../assets/img/slip/lone_pine_2020/uncertainty.webp" alt="Uncertainty of slip for the 2020 Lone Pine earthquake" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. The track's noise is taken as measured on its residual beyond 10 km of the fault (3 mm, correlated over 10.5 km) and propagated through the final inversion, linearised about its solution. It does not include the fault's angles, the crust or the smoothing.</figcaption>
+          </figure>
+        </details>
+      </article>
+
+      <article class="project" id="searles-valley-2020">
+        <h2>2020 Searles Valley Earthquake, California</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>4 June 2020, 01:32 UTC; Mw 5.5 (USGS), an aftershock of the 2019 Ridgecrest sequence</dd>
+          <dt>Our model</dt>
+          <dd>Mw 5.48 (net 5.48); peak slip 0.08 m at 9 km depth near 35.63°N, 117.44°W; right-lateral, 6 to 12 km deep</dd>
+          <dt>Main caveat</dt>
+          <dd>The signal is a few millimetres. The data fix the size, the place and the depth, about five numbers in all; the shape of the slip is the smoothing's. A plane at right angles to this one (striking 241°) fits equally well. The one used was chosen because the relocated aftershocks lie near it</dd>
+          <dt>Fault</dt>
+          <dd>One plane through the epicentre, 20 km long, striking 148° and dipping 82° west-south-west, from 4 to 15 km depth</dd>
+          <dt>Data</dt>
+          <dd>Sentinel-1 tracks 071 (descending) and 064 (ascending), processed by us as time series, and 16 GNSS stations, with the motion that followed the Ridgecrest earthquakes taken out</dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/searles_valley_2020_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.01 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/searles_valley_2020/slip.webp"><img src="../../assets/img/slip/searles_valley_2020/slip.webp" alt="Slip on the fault of the 2020 Searles Valley earthquake, and a map of its upper edge" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude on the fault against distance along strike from its south-eastern end and depth, with the moment magnitude and peak slip. (B) The fault's upper edge, at 4 km depth, on a shaded-relief map, thick where the fault slipped more than 3 cm below, with the USGS epicentre.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/searles_valley_2020/geometry.webp"><img src="../../assets/img/slip/searles_valley_2020/geometry.webp" alt="Three-dimensional view of the fault of the 2020 Searles Valley earthquake, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The fault in three dimensions, seen from the south-west, coloured by slip, with the mesh, its upper edge (thick line) and the hypocentre; depth not exaggerated.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: Sentinel-1 and GNSS</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/searles_valley_2020/insar.webp"><img src="../../assets/img/slip/searles_valley_2020/insar.webp" alt="Sentinel-1 maps of the 2020 Searles Valley earthquake, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Sentinel-1 maps.</strong> Each track: the ground's offset at the earthquake, from our own time series of all the track's images, (A) less its median and (B) with the inversion's plane removed. Red: towards the satellite. The black line is the fault's upper edge, where it slipped more than 3 cm below. Track 071 shows little of the earthquake, as the model expects.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/searles_valley_2020/gnss_offsets.webp"><img src="../../assets/img/slip/searles_valley_2020/gnss_offsets.webp" alt="GNSS offsets of the 2020 Searles Valley earthquake, observed and predicted by the model" loading="lazy"></a>
+            <figcaption><strong>GNSS.</strong> Horizontal offsets observed (black) and predicted by the final model (red). The nearest station, 9.5 km away, moved 3.5 mm. The offsets come from daily positions (our own solutions, SOPAC's and the Nevada Geodetic Laboratory's).</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/searles_valley_2020/fits_phase.webp"><img src="../../assets/img/slip/searles_valley_2020/fits_phase.webp" alt="Data, model and residual for the 2020 Searles Valley earthquake: Sentinel-1" loading="lazy"></a>
+            <figcaption><strong>Fits.</strong> Each track's samples: (A) the data with the inversion's plane removed, (B) the model's fault part and (C) the residual, with its rms. On dates without an earthquake the same search never found a signal a third as strong. The radar alone gives Mw 5.39 ± 0.22 and the stations alone 5.51 ± 0.08.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/searles_valley_2020/uncertainty.webp"><img src="../../assets/img/slip/searles_valley_2020/uncertainty.webp" alt="Uncertainty of slip for the 2020 Searles Valley earthquake" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each track's noise is taken as measured on its residual beyond 10 km of the fault (2&ndash;3 mm, correlated over 6.5&ndash;8.5 km) and propagated through the final inversion, linearised about its solution. It does not include the fault's angles, the crust or the smoothing.</figcaption>
           </figure>
         </details>
       </article>
@@ -1498,7 +2010,7 @@
           <dt>Our model</dt>
           <dd>Mw 7.96 (net 7.79), which is probably too large (see the caveat); peak slip 3.6 m at 27 km below sea level near 0.1°S, 80.3°W; thrust and right-lateral, in one patch 16 to 38 km deep</dd>
           <dt>Main caveat</dt>
-          <dd>There is only one radar view, and the nearest GNSS station is 65 km away, so slip below about 35 km is not resolved and probably inflates the size. The net Mw, 7.79, does not count slip that cancels and is close to the USGS's. No data are left to test the model with</dd>
+          <dd>There is only one radar view, and the nearest GNSS station is 65 km away, so slip below about 35 km is not resolved and probably inflates the size. The net Mw, 7.79, does not count slip that cancels and is close to the USGS's. The largest slip could be anywhere from 3.6 to 5.2 m: smoothing the sideways part of the slip ten times as strongly predicts left-out data about 10% better and gives 5.2 m at 25 km, with the same size. No data are left to test the model with</dd>
           <dt>Fault</dt>
           <dd>The plate interface of Slab2 (Hayes et al., 2018), 325 km along the trench, from 12 to 60 km below sea level. Slip is held at zero at its upper edge, which predicts left-out data better than an open edge</dd>
           <dt>Data</dt>
@@ -1757,9 +2269,133 @@
         </details>
       </article>
 
+      <article class="project" id="hector-mine-1999">
+        <h2>1999 Hector Mine Earthquake, California</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>16 October 1999, 09:46 UTC; Mw 7.1 (USGS)</dd>
+          <dt>Our model</dt>
+          <dd>Mw 7.16 (net 7.12); peak slip 4.9 m at the surface near 34.62°N, 116.33°W; right-lateral, mostly in the top 13 km</dd>
+          <dt>Main caveat</dt>
+          <dd>No radar data within 2 km of the faults are used, so slip in the top 2 km leans on the smoothing. Along most of the rupture it follows the largest offsets measured at the surface, but over the southernmost 18 km the model has about twice as much</dd>
+          <dt>Fault</dt>
+          <dd>Two faults, from the surface to 20 km depth. The main one follows the mapped rupture for 58 km and holds nine tenths of the moment; it dips 68° east-north-east at its northern end, 83° west-south-west in the middle and 66° east-north-east at its southern end. The other is a vertical branch 21 km long that runs north from the epicentre, under a line of aftershocks; no break was mapped above it</dd>
+          <dt>Data</dt>
+          <dd>ERS radar images, processed by us: interferograms (descending, 15 September to 20 October 1999; ascending, 12 November 1995 to 21 November 1999) and pixel offsets along the flight direction of the descending pair. GNSS offsets at 119 stations (Nevada Geodetic Laboratory)</dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/hector_mine_1999_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.06 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/hector_mine_1999/slip.webp"><img src="../../assets/img/slip/hector_mine_1999/slip.webp" alt="Slip on the two faults of the 1999 Hector Mine earthquake, and a map of the faults" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude on each fault against distance along strike from its northern end and depth, with each fault's moment magnitude and peak slip. (B) The faults' lines at the surface on a shaded-relief map, the main one in black and the branch in red, their bottom edges dashed, with the USGS epicentre.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/hector_mine_1999/geometry.webp"><img src="../../assets/img/slip/hector_mine_1999/geometry.webp" alt="Three-dimensional view of the two faults of the 1999 Hector Mine earthquake, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The faults in three dimensions, seen from the west-south-west, coloured by slip, with the mesh, their upper edges (thick lines) and the hypocentre; depth not exaggerated.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/hector_mine_1999/offsets_profile.webp"><img src="../../assets/img/slip/hector_mine_1999/offsets_profile.webp" alt="Right-lateral slip at the surface along the main fault of the 1999 Hector Mine earthquake: the model against measured offsets" loading="lazy"></a>
+          <figcaption><strong>Slip at the surface, against offsets the inversion never used.</strong> The model's right-lateral slip at the surface along the main fault (red) and the offsets measured within 1.5 km of it (blue; Fault Displacement Hazard Initiative database). Many of these are on secondary breaks or a part of the whole step, so the largest ones at each place are the ones to compare with. Those without a stated direction are taken as right-lateral.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: ERS radar and GNSS</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/hector_mine_1999/insar.webp"><img src="../../assets/img/slip/hector_mine_1999/insar.webp" alt="ERS interferograms of the 1999 Hector Mine earthquake, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>ERS interferograms.</strong> Each pair (A) as processed and (B) with the inversion's linear ramp removed from the whole product. Only ground where two ways of unwrapping the phase agree is shown and used. The descending pair ends four days after the earthquake, the ascending one five weeks after it. Wrapped phase: one cycle of colour is half the radar wavelength of line-of-sight change (2.8 cm).</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/hector_mine_1999/offsets_corrected.webp"><img src="../../assets/img/slip/hector_mine_1999/offsets_corrected.webp" alt="ERS pixel offsets of the 1999 Hector Mine earthquake, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Pixel offsets.</strong> Motion along the flight direction (south-south-west) in the descending pair, (A) as processed, less its median, and (B) with the plane the inversion fitted removed, on the same colours. The inversion uses the offsets 2 to 30 km from the faults.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/hector_mine_1999/gnss_offsets.webp"><img src="../../assets/img/slip/hector_mine_1999/gnss_offsets.webp" alt="GNSS offsets of the 1999 Hector Mine earthquake, observed and predicted by the model" loading="lazy"></a>
+            <figcaption><strong>GNSS.</strong> Horizontal offsets observed (black) and predicted by the final model (red): (A) all of southern California and (B) near the faults, each with its own arrow scale; an arrow with a number is drawn shorter than it is. Without the stations, the radar gives the same size (net Mw 7.13). The ground kept moving for years afterwards; slip on these faults does not explain that motion, and it is not modelled here.</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/hector_mine_1999/fits_phase.webp"><img src="../../assets/img/slip/hector_mine_1999/fits_phase.webp" alt="Data, model and residual for the 1999 Hector Mine earthquake: interferograms" loading="lazy"></a>
+            <figcaption><strong>Fits: interferograms.</strong> Each pair's samples: (A) the data with the inversion's plane removed, (B) the model's fault part and (C) the residual, with its rms.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/hector_mine_1999/fits_offsets.webp"><img src="../../assets/img/slip/hector_mine_1999/fits_offsets.webp" alt="Data, model and residual for the 1999 Hector Mine earthquake: pixel offsets" loading="lazy"></a>
+            <figcaption><strong>Fits: pixel offsets.</strong> As above, for the motion along the flight direction.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/hector_mine_1999/uncertainty.webp"><img src="../../assets/img/slip/hector_mine_1999/uncertainty.webp" alt="Uncertainty of slip for the 1999 Hector Mine earthquake" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each series' noise is taken as measured on its residual beyond 10 km of the faults (10 and 13 mm for the interferograms, correlated over 8.5&ndash;18.5 km; 60 mm for the offsets, over 8.5 km), and the GNSS noise as 1.5 times its assigned error; all are propagated through the final inversion, linearised about its solution. It does not include the dips, the crust or the smoothing, which matters most in the top 2 km.</figcaption>
+          </figure>
+        </details>
+      </article>
+
+      <article class="project" id="landers-1992">
+        <h2>1992 Landers and Big Bear Earthquakes, California</h2>
+        <hr>
+        <dl class="facts">
+          <dt>Date</dt>
+          <dd>28 June 1992: Landers, 11:57 UTC, Mw 7.3, and Big Bear, 15:05 UTC, Mw 6.3 (USGS)</dd>
+          <dt>Our model</dt>
+          <dd>Mw 7.35 (net 7.29) for the two together: 7.31 on the main fault, 6.55 on the Big Bear fault. Peak slip 7.0 m at the surface near 34.51°N, 116.53°W; right-lateral on the main fault, mostly in the top 14 km</dd>
+          <dt>Main caveat</dt>
+          <dd>Between 30 and 40 km along the main fault the model has 6 to 7 m of slip at the surface, where nine in ten of the offsets measured on the ground are below 3.5 m and the largest is 5.4 m. Part of the difference may be motion spread beside the break, which such measurements miss (<a href="https://doi.org/10.1002/2014gc005693">Milliner et al., 2015</a>); the rest is the smoothing, because no radar data within 2 km of the faults are used. The data span both earthquakes, so nothing here separates them in time</dd>
+          <dt>Fault</dt>
+          <dd>Five vertical faults, from the surface to 20 km depth. The main one follows the mapped rupture for 91 km, from the Johnson Valley to the Camp Rock fault. Beside it are a second strand on the Emerson fault, two short left-lateral faults that strike east, and the left-lateral Big Bear fault, which did not break the surface. Each may slip only one way along strike</dd>
+          <dt>Data</dt>
+          <dd>ERS radar images, processed by us: interferograms (ascending, 26 May to 30 June 1992; descending, 24 April to 3 July 1992) and pixel offsets along the flight direction of both pairs. GPS surveys at 64 stations, from <a href="https://doi.org/10.1785/bssa0840030625">Hudnut et al. (1994)</a></dd>
+          <dt>Download</dt>
+          <dd><a href="../../assets/data/slip/landers_1992_slip_model.zip">The slip model</a>: the nodes and triangles of its
+          mesh with their slip, as CSV, and a README with the conventions (zip, 0.06 MB)</dd>
+        </dl>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/landers_1992/slip.webp"><img src="../../assets/img/slip/landers_1992/slip.webp" alt="Slip on the five faults of the 1992 Landers and Big Bear earthquakes, and a map of the faults" loading="lazy"></a>
+          <figcaption><strong>Slip.</strong> (A) Slip magnitude on each fault against distance along strike from its north-western or western end (south-western on the Big Bear fault) and depth, with each fault's moment magnitude and peak slip. (B) The faults' lines at the surface on a shaded-relief map, the main one in black and the others in the colours beside their names in A, with the USGS epicentres.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/landers_1992/geometry.webp"><img src="../../assets/img/slip/landers_1992/geometry.webp" alt="Three-dimensional view of the five faults of the 1992 Landers and Big Bear earthquakes, coloured by slip" loading="lazy"></a>
+          <figcaption><strong>Geometry.</strong> The faults in three dimensions, seen from the west-south-west, coloured by slip, with the mesh, their upper edges (thick lines) and the hypocentres; depth not exaggerated.</figcaption>
+        </figure>
+        <figure class="slip-figure">
+          <a href="../../assets/img/slip/landers_1992/offsets_profile.webp"><img src="../../assets/img/slip/landers_1992/offsets_profile.webp" alt="Right-lateral slip at the surface along the main fault of the 1992 Landers earthquake: the model against measured offsets" loading="lazy"></a>
+          <figcaption><strong>Slip at the surface, against offsets the inversion never used.</strong> The model's right-lateral slip at the surface along the main fault (red) and the offsets measured on the ground within 1.5 km of it (blue; Fault Displacement Hazard Initiative database). Many of these are on secondary breaks or a part of the whole step, so the largest ones at each place are the ones to compare with.</figcaption>
+        </figure>
+        <details class="slip-more">
+          <summary>The data: ERS radar and GPS</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/landers_1992/insar.webp"><img src="../../assets/img/slip/landers_1992/insar.webp" alt="ERS interferograms of the 1992 Landers and Big Bear earthquakes, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>ERS interferograms.</strong> Each pair (A) as processed and (B) with the inversion's plane removed, each separate piece at its own constant. Only ground where two ways of unwrapping the phase agree is shown and used. Wrapped phase: one cycle of colour is half the radar wavelength of line-of-sight change (2.8 cm).</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/landers_1992/offsets_corrected.webp"><img src="../../assets/img/slip/landers_1992/offsets_corrected.webp" alt="ERS pixel offsets of the 1992 Landers and Big Bear earthquakes, as processed and corrected" loading="lazy"></a>
+            <figcaption><strong>Pixel offsets.</strong> Motion along the flight direction (north-north-west on the ascending pair, south-south-west on the descending one), (A) as processed, less the median, and (B) with the plane the inversion fitted removed, on the same colours. The inversion uses the offsets 2 to 30 km from the faults.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/landers_1992/gnss_offsets.webp"><img src="../../assets/img/slip/landers_1992/gnss_offsets.webp" alt="GPS offsets of the 1992 Landers and Big Bear earthquakes, observed and predicted by the model" loading="lazy"></a>
+            <figcaption><strong>GPS.</strong> Horizontal motion between surveys before and after the earthquakes, observed (black; <a href="https://doi.org/10.1785/bssa0840030625">Hudnut et al. (1994)</a>) and predicted by the final model (red); an arrow with a number is drawn shorter than it is. The same authors' laser survey was kept out of the inversion as a test: its 23 marks more than 2 km from the faults moved 1.08 ± 0.02 times what the model gives them.</figcaption>
+          </figure>
+        </details>
+        <details class="slip-more">
+          <summary>Fits to the data and uncertainty</summary>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/landers_1992/fits_phase.webp"><img src="../../assets/img/slip/landers_1992/fits_phase.webp" alt="Data, model and residual for the 1992 Landers and Big Bear earthquakes: interferograms" loading="lazy"></a>
+            <figcaption><strong>Fits: interferograms.</strong> Each pair's samples: (A) the data with the inversion's plane removed, (B) the model's fault part and (C) the residual, with its rms.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/landers_1992/fits_offsets.webp"><img src="../../assets/img/slip/landers_1992/fits_offsets.webp" alt="Data, model and residual for the 1992 Landers and Big Bear earthquakes: pixel offsets" loading="lazy"></a>
+            <figcaption><strong>Fits: pixel offsets.</strong> As above, for the motion along the flight direction. Most of what is left is the offsets' own noise.</figcaption>
+          </figure>
+          <figure class="slip-figure">
+            <a href="../../assets/img/slip/landers_1992/uncertainty.webp"><img src="../../assets/img/slip/landers_1992/uncertainty.webp" alt="Uncertainty of slip for the 1992 Landers and Big Bear earthquakes" loading="lazy"></a>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each series' noise is taken as measured on its residual beyond 10 km of the faults (8 and 10 mm for the interferograms, correlated over 5.5&ndash;9.5 km; 130 and 250 mm for the offsets, over 1.5 km), and the GPS noise as its assigned error; all are propagated through the final inversion, linearised about its solution. It does not include the crust or the smoothing. The size does depend on the smoothing: Mw 7.33 to 7.36 over the range that predicts left-out data about equally well.</figcaption>
+          </figure>
+        </details>
+      </article>
+
       <div class="page-note">
         <p>These models are research products and will change as the data and methods improve. Last updated
-        25 December 2026.</p>
+        26 December 2026.</p>
         <p>Data: NISAR (NASA/ISRO) through the Alaska Satellite Facility; ALOS-2 (JAXA); Copernicus Sentinel-1 (ESA),
         with interferograms from COMET LiCSAR and offsets from Ou, Lazecký, Watson, Maghsoudi and Wright (2024, CEDA);
         Copernicus Sentinel-2 (ESA), with offsets for Ridgecrest from Valkaniotis (2019, Zenodo); ALOS-2 and Sentinel-1
@@ -1783,6 +2419,8 @@
         for Petrinja, survey benchmarks and GNSS from Henriquet et al. (2022, Zenodo) and ground offsets from Baize et al. (2021, Zenodo);
         for Pedernales, a Sentinel-1 interferogram from Kwong et al. (2019) and the Slab2 interface;
         for Sarez, a Sentinel-1 interferogram from ARIA (NASA/JPL and ASF), the fault line of Elliott et al. (2020) and GNSS offsets from Zubovich et al. (2022, Zenodo);
+        for the California earthquakes since 2020, our own processing of Copernicus Sentinel-1 data, and GNSS from our own solutions, SOPAC and the Nevada Geodetic Laboratory;
+        for Hector Mine and Landers, our own processing of ERS data (ESA), offsets at the surface from the Fault Displacement Hazard Initiative database, and at Landers GPS and laser surveys from Hudnut et al. (1994);
         for Gorkha, ALOS-2 interferograms from Lindsey et al. (2015, UC San Diego) and elevations from Copernicus WorldDEM-90 (© DLR e.V. 2010&ndash;2014 and © Airbus Defence and Space GmbH 2014&ndash;2018, provided under COPERNICUS by the European Union and ESA); fault traces for Kaikōura from Xu et al. (2018) and for
         Ridgecrest from Valkaniotis (2019) and Ponti et al. (2020, USGS); GNSS from the Nevada Geodetic Laboratory;
         earthquake parameters from the USGS. Maps: shaded relief from GMT's
