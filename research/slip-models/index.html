@@ -535,13 +535,13 @@
           <dt>Date</dt>
           <dd>5 December 2024, 18:44 UTC; Mw 7.0 (USGS)</dd>
           <dt>Our model</dt>
-          <dd>Mw 7.19 (net 7.13); peak slip 2.6 m at the sea floor near 40.42°N, 124.92°W; right-lateral, with a smaller part that lifts the southern side, mostly in the top 23 km</dd>
+          <dd>Mw 7.20 (net 7.17); peak slip 3.6 m at 5 km depth near 40.41°N, 124.92°W; right-lateral, with a part that lifts the southern side, mostly in the top 25 km</dd>
           <dt>Main caveat</dt>
-          <dd>All the data are on land, at one end of the fault, so how far offshore the slip reaches is poorly known: on a fault drawn 20 km longer at sea, which predicts left-out data 5% worse, the middle of the slip moves 9 km farther out and the peak drops to 2.4 m, with the same size. The part that lifts the southern side is larger than the seismic solutions allow. Under land, 7 to 18 km deep, up to 0.5 m of slip goes the wrong way (left-lateral) and is probably not real</dd>
+          <dd>All the data are on land, at one end of the fault, so how far offshore the slip reaches is poorly known: on a fault drawn 20 km longer at sea, which fits about as well, the middle of the slip moves 7 km farther out and the peak drops to 3.1 m, with the same size. The part that lifts the southern side, up to 2.1 m, is much larger than the seismic solutions allow. Without it the size would be Mw 7.07, but the model would predict hidden stations worse</dd>
           <dt>Fault</dt>
-          <dd>One plane along the Mendocino fault zone, 110 km long, striking 101° and dipping 75° south, from the sea floor to 32 km depth; seismic solutions are steeper, 88 to 90°. Under land it is held at zero slip at the surface, because the radar images beside it show no break there</dd>
+          <dd>One plane along the Mendocino fault zone, 98 km long, striking 100° and dipping 84° south, from the sea floor to 32 km depth; seismic solutions are steeper, 88 to 90°. Its sideways slip can only be right-lateral, and under land it is held at zero slip at the surface, because the radar images beside it show no break there</dd>
           <dt>Data</dt>
-          <dd>Sentinel-1 tracks 115 (descending) and 035 (ascending), processed by us as time series, and 77 GNSS stations</dd>
+          <dd>Sentinel-1 tracks 115 (descending), 035 and 108 (ascending), processed by us as time series, and 77 GNSS stations</dd>
           <dt>Download</dt>
           <dd><a href="../../assets/data/slip/mendocino_2024_slip_model.zip">The slip model</a>: the nodes and triangles of its
           mesh with their slip, as CSV, and a README with the conventions (zip, 0.01 MB)</dd>
@@ -558,22 +558,22 @@
           <summary>The data: Sentinel-1 and GNSS</summary>
           <figure class="slip-figure">
             <a href="../../assets/img/slip/mendocino_2024/insar.webp"><img src="../../assets/img/slip/mendocino_2024/insar.webp" alt="Sentinel-1 maps of the 2024 Cape Mendocino earthquake, as processed and corrected" loading="lazy"></a>
-            <figcaption><strong>Sentinel-1 maps.</strong> Each track: the ground's offset at the earthquake, from our own time series of all the track's images, (A) less its median and (B) with the inversion's plane removed. Red: towards the satellite. The black line is the fault. On track 115, the ground around station P163 is not used.</figcaption>
+            <figcaption><strong>Sentinel-1 maps.</strong> Each track: the ground's offset at the earthquake, from our own time series, (A) less its median and (B) with the inversion's plane removed. Red: towards the satellite. The black line is the fault. Tracks 115 and 035 use all the images; track 108, and track 115 around station P163, only those within 75 days of the earthquake, because weak links between later images lose part of the motion there.</figcaption>
           </figure>
           <figure class="slip-figure">
             <a href="../../assets/img/slip/mendocino_2024/gnss_offsets.webp"><img src="../../assets/img/slip/mendocino_2024/gnss_offsets.webp" alt="GNSS offsets of the 2024 Cape Mendocino earthquake, observed and predicted by the model" loading="lazy"></a>
-            <figcaption><strong>GNSS.</strong> Horizontal offsets observed (black) and predicted by the final model (red); an arrow with a number is drawn shorter than it is. When one station at a time is hidden, the model misses its horizontal offset by 5.5 mm (rms, within 170 km of the epicentre), and interpolating between its neighbours by 7.8 mm; the model misses the two nearest stations most, by 20 and 23 mm. The offsets come from daily positions (our own solutions, SOPAC's and the Nevada Geodetic Laboratory's). The stations moved on in the following year, as if the fault had slipped by another Mw 6.8, a quarter of the earthquake's moment; that is not part of this model.</figcaption>
+            <figcaption><strong>GNSS.</strong> Horizontal offsets observed (black) and predicted by the final model (red); an arrow with a number is drawn shorter than it is. Three stations on the coast (P157, P158 and P159) moved differently from the ground around them, by 10 to 17 mm along track 108's look, so they count for little in the inversion, and the model misses them by 9 to 30 mm. When one of the other stations is hidden, the model misses its horizontal offset by 1.6 mm (rms, within 170 km of the epicentre), and interpolating between its neighbours by 3.6 mm. The offsets come from daily positions (our own solutions, SOPAC's and the Nevada Geodetic Laboratory's). The stations moved on in the following year, by roughly half as much again as in the earthquake; that is not part of this model.</figcaption>
           </figure>
         </details>
         <details class="slip-more">
           <summary>Fits to the data and uncertainty</summary>
           <figure class="slip-figure">
             <a href="../../assets/img/slip/mendocino_2024/fits_phase.webp"><img src="../../assets/img/slip/mendocino_2024/fits_phase.webp" alt="Data, model and residual for the 2024 Cape Mendocino earthquake: Sentinel-1" loading="lazy"></a>
-            <figcaption><strong>Fits.</strong> Each track's samples: (A) the data with the inversion's plane removed, (B) the model's fault part and (C) the residual, with its rms. The size and the slip offshore rest on the stations: the radar alone cannot tell them, because all of it lies beside the eastern end of the fault.</figcaption>
+            <figcaption><strong>Fits.</strong> Each track's samples: (A) the data with the inversion's plane removed, (B) the model's fault part and (C) the residual, with its rms. All the maps lie beside the eastern end of the fault, away from most of the slip.</figcaption>
           </figure>
           <figure class="slip-figure">
             <a href="../../assets/img/slip/mendocino_2024/uncertainty.webp"><img src="../../assets/img/slip/mendocino_2024/uncertainty.webp" alt="Uncertainty of slip for the 2024 Cape Mendocino earthquake" loading="lazy"></a>
-            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each track's noise is taken as measured on its residual beyond 10 km of the fault (2 mm, correlated over 7.5&ndash;11.5 km) and propagated through the final inversion, linearised about its solution. It does not include the fault's angles, the crust or the smoothing. Those matter more here than the noise does.</figcaption>
+            <figcaption><strong>Uncertainty.</strong> One standard deviation of slip magnitude from data noise, with the slip contours. Each track's noise is taken as measured on its residual beyond 10 km of the fault (2 to 4 mm, correlated over 7.5&ndash;10.5 km) and propagated through the final inversion, linearised about its solution. It does not include the fault's angles, the crust or the smoothing. Those matter more here than the noise does.</figcaption>
           </figure>
         </details>
       </article>
